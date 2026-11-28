@@ -1,7 +1,3 @@
-"MBW
-"MLB
-"PDX
-"PPT
 ISN
 SXF
 VUO

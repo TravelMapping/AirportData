@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-22T19:54:17.709287Z",
+  "generated_at": "2026-11-28T16:41:24.673101Z",
   "stats": {
     "active_users": 53,
-    "airports_mapped": 669,
-    "total_visits": 5266
+    "airports_mapped": 670,
+    "total_visits": 5271
   },
   "top_travelers": [
     {
@@ -49,14 +49,18 @@
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=M3200\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">M3200</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=cebarb98\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cebarb98</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=keithcavey\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">keithcavey</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=neptun\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">neptun</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=northernkeys\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">northernkeys</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=sneezy\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">sneezy</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=dharwood\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">dharwood</a> joined the site as a new traveler!"
+    "<a href=\"/AirportData/air/web/user.html?user=sneezy\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">sneezy</a> joined the site as a new traveler!"
   ],
   "recently_added_airports": [
+    {
+      "code": "MBW",
+      "name": "Melbourne Moorabbin Airport"
+    },
     {
       "code": "SBY",
       "name": "Salisbury Ocean City Wicomico Regional Airport"
@@ -72,10 +76,6 @@
     {
       "code": "SFB",
       "name": "Orlando Sanford International Airport"
-    },
-    {
-      "code": "ACC",
-      "name": "Kotoka International Airport"
     }
   ]
 }

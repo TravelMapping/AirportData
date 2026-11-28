@@ -160,6 +160,19 @@
     "visits": []
   },
   {
+    "code": "MBW",
+    "name": "Melbourne Moorabbin Airport",
+    "lat": -37.977765,
+    "lon": 145.099799,
+    "country": "AUS",
+    "visits": [
+      "#Melbourne,",
+      "Aus",
+      "L",
+      "Vic,"
+    ]
+  },
+  {
     "code": "MEL",
     "name": "Melbourne Airport",
     "lat": -37.670732,
@@ -2517,7 +2530,12 @@
     "lat": -17.5567,
     "lon": -149.6114,
     "country": "PYF",
-    "visits": []
+    "visits": [
+      "#Papeete,",
+      "A",
+      "D",
+      "Tahiti"
+    ]
   },
   {
     "code": "DIA",
@@ -4899,7 +4917,11 @@
     "lat": 28.1028,
     "lon": -80.6453,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "#Melbourne,",
+      "FL",
+      "X"
+    ]
   },
   {
     "code": "MLI",
@@ -5291,7 +5313,12 @@
     "lat": 45.5898,
     "lon": -122.5951,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "#Portland,",
+      "A",
+      "D",
+      "OR"
+    ]
   },
   {
     "code": "PGD",

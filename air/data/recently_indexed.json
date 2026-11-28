@@ -1,5 +1,9 @@
 [
   {
+    "code": "MBW",
+    "name": "Melbourne Moorabbin Airport"
+  },
+  {
     "code": "SBY",
     "name": "Salisbury Ocean City Wicomico Regional Airport"
   },
@@ -14,9 +18,5 @@
   {
     "code": "SFB",
     "name": "Orlando Sanford International Airport"
-  },
-  {
-    "code": "ACC",
-    "name": "Kotoka International Airport"
   }
 ]
