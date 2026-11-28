@@ -11,7 +11,7 @@ ABQ A D        #Albuquerque
 DEN A D L      #Denver
 SLC A D        #Salt Lake City
 SEA L          #Seattle-Tacoma
-"PDX A D        #Portland, OR"
+PDX A D        #Portland, OR
 MCI A D        #Kansas City
 OKC A D        #Oklahoma City
 TUL A D        #Tulsa
@@ -41,7 +41,7 @@ HSV A D        #Huntsville
 CWF A D        #Lake Charles
 ATL A D        #Atlanta
 MCO A D        #Orlando
-"MLB X          #Melbourne, FL"
+MLB X          #Melbourne, FL
 BUR X          #Burbank
 COS X          #Colorado Springs
 MVY X          #Martha's Vineyard
@@ -52,7 +52,7 @@ PVD X          #Providence
 PPG L          #Pago Pago
 NAN A D        #Nadi
 ADL A D        #Adelaide
-"MBW L          #Melbourne, Vic, Aus"
+MBW L          #Melbourne, Vic, Aus
 SYD A D L      #Sydney
 ASP A D        #Alice Springs
 BNE L          #Brisbane
@@ -67,5 +67,5 @@ YYC A D        #Calgary
 YVR A D        #Vancouver
 CHC A D        #Christchurch
 AKL L          #Auckland
-"PPT A D        #Papeete, Tahiti"
+PPT A D        #Papeete, Tahiti
 DUB A D        #Dublin
