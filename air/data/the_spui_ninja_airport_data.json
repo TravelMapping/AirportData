@@ -4936,6 +4936,14 @@
     "visits": []
   },
   {
+    "code": "MUL",
+    "name": "Spence Airport",
+    "lat": 31.141569,
+    "lon": -83.703718,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "MVY",
     "name": "Martha's Vineyard Airport",
     "lat": 41.3931,
@@ -5107,6 +5115,14 @@
     "name": "Worcester Regional Airport",
     "lat": 42.2672,
     "lon": -71.8758,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "ORL",
+    "name": "Orlando Executive Airport",
+    "lat": 28.5455,
+    "lon": -81.332901,
     "country": "USA",
     "visits": []
   },
@@ -5986,6 +6002,22 @@
     "name": "Concord-Padgett Regional Airport",
     "lat": 35.3878,
     "lon": -80.7091,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "VAD",
+    "name": "Moody Air Force Base",
+    "lat": 30.9678001404,
+    "lon": -83.1930007935,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "VDI",
+    "name": "Vidalia Regional Airport",
+    "lat": 32.192699432373,
+    "lon": -82.371200561523,
     "country": "USA",
     "visits": []
   },

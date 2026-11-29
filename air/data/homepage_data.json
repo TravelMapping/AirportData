@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T16:41:24.673101Z",
+  "generated_at": "2026-11-28T18:45:11.354908Z",
   "stats": {
-    "active_users": 53,
-    "airports_mapped": 670,
-    "total_visits": 5271
+    "active_users": 54,
+    "airports_mapped": 671,
+    "total_visits": 5331
   },
   "top_travelers": [
     {
@@ -27,55 +27,49 @@
       "rank": 1,
       "code": "DEN",
       "name": "Denver International Airport",
-      "visitor_count": 38
+      "visitor_count": 39
+    },
+    {
+      "rank": 2,
+      "code": "ATL",
+      "name": "Hartsfield–Jackson Atlanta International Airport",
+      "visitor_count": 36
     },
     {
       "rank": 2,
       "code": "LAX",
       "name": "Los Angeles International Airport",
       "visitor_count": 36
-    },
-    {
-      "rank": 3,
-      "code": "ATL",
-      "name": "Hartsfield–Jackson Atlanta International Airport",
-      "visitor_count": 35
-    },
-    {
-      "rank": 3,
-      "code": "MCO",
-      "name": "Orlando International Airport",
-      "visitor_count": 35
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=presidentman\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">presidentman</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=M3200\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">M3200</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=cebarb98\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cebarb98</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=keithcavey\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">keithcavey</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=neptun\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">neptun</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=northernkeys\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">northernkeys</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=sneezy\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">sneezy</a> joined the site as a new traveler!"
+    "<a href=\"/AirportData/air/web/user.html?user=northernkeys\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">northernkeys</a> joined the site as a new traveler!"
   ],
   "recently_added_airports": [
     {
+      "code": "MUL",
+      "name": "Spence Airport"
+    },
+    {
+      "code": "ORL",
+      "name": "Orlando Executive Airport"
+    },
+    {
+      "code": "VAD",
+      "name": "Moody Air Force Base"
+    },
+    {
+      "code": "VDI",
+      "name": "Vidalia Regional Airport"
+    },
+    {
       "code": "MBW",
       "name": "Melbourne Moorabbin Airport"
-    },
-    {
-      "code": "SBY",
-      "name": "Salisbury Ocean City Wicomico Regional Airport"
-    },
-    {
-      "code": "TAT",
-      "name": "Poprad-Tatry Airport"
-    },
-    {
-      "code": "BRS",
-      "name": "Bristol Airport"
-    },
-    {
-      "code": "SFB",
-      "name": "Orlando Sanford International Airport"
     }
   ]
 }

@@ -1,22 +1,22 @@
 [
   {
+    "code": "MUL",
+    "name": "Spence Airport"
+  },
+  {
+    "code": "ORL",
+    "name": "Orlando Executive Airport"
+  },
+  {
+    "code": "VAD",
+    "name": "Moody Air Force Base"
+  },
+  {
+    "code": "VDI",
+    "name": "Vidalia Regional Airport"
+  },
+  {
     "code": "MBW",
     "name": "Melbourne Moorabbin Airport"
-  },
-  {
-    "code": "SBY",
-    "name": "Salisbury Ocean City Wicomico Regional Airport"
-  },
-  {
-    "code": "TAT",
-    "name": "Poprad-Tatry Airport"
-  },
-  {
-    "code": "BRS",
-    "name": "Bristol Airport"
-  },
-  {
-    "code": "SFB",
-    "name": "Orlando Sanford International Airport"
   }
 ]
