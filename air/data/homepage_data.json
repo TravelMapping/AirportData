@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T18:45:11.354908Z",
+  "generated_at": "2026-11-29T21:09:30.337795Z",
   "stats": {
     "active_users": 54,
-    "airports_mapped": 671,
+    "airports_mapped": 670,
     "total_visits": 5331
   },
   "top_travelers": [
@@ -37,13 +37,19 @@
     },
     {
       "rank": 2,
+      "code": "MCO",
+      "name": "Orlando International Airport",
+      "visitor_count": 36
+    },
+    {
+      "rank": 2,
       "code": "LAX",
       "name": "Los Angeles International Airport",
       "visitor_count": 36
     }
   ],
   "recent_updates": [
-    "<a href=\"/AirportData/air/web/user.html?user=presidentman\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">presidentman</a> joined the site as a new traveler!",
+    "<a href=\"/AirportData/air/web/user.html?user=presidentman\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">presidentman</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=M3200\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">M3200</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=cebarb98\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cebarb98</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=keithcavey\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">keithcavey</a> joined the site as a new traveler!",
