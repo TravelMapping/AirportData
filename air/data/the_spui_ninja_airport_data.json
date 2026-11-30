@@ -997,6 +997,14 @@
     "visits": []
   },
   {
+    "code": "BLL",
+    "name": "Billund Airport",
+    "lat": 55.740335,
+    "lon": 9.157019,
+    "country": "DNK",
+    "visits": []
+  },
+  {
     "code": "CPH",
     "name": "Copenhagen Airport",
     "lat": 55.6136,
@@ -1613,6 +1621,14 @@
     "lat": 52.7019,
     "lon": -8.9248,
     "country": "IRL",
+    "visits": []
+  },
+  {
+    "code": "EGS",
+    "name": "Egilssta\u00f0ir Airport",
+    "lat": 65.2833023071289,
+    "lon": -14.401399612426758,
+    "country": "ISL",
     "visits": []
   },
   {
@@ -5753,6 +5769,14 @@
       "A",
       "D"
     ]
+  },
+  {
+    "code": "SPG",
+    "name": "Albert Whitted Airport",
+    "lat": 27.7651,
+    "lon": -82.626999,
+    "country": "USA",
+    "visits": []
   },
   {
     "code": "SPI",

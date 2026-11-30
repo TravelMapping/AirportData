@@ -1,22 +1,22 @@
 [
   {
+    "code": "BLL",
+    "name": "Billund Airport"
+  },
+  {
+    "code": "EGS",
+    "name": "Egilsstaðir Airport"
+  },
+  {
+    "code": "SPG",
+    "name": "Albert Whitted Airport"
+  },
+  {
     "code": "MUL",
     "name": "Spence Airport"
   },
   {
     "code": "ORL",
     "name": "Orlando Executive Airport"
-  },
-  {
-    "code": "VAD",
-    "name": "Moody Air Force Base"
-  },
-  {
-    "code": "VDI",
-    "name": "Vidalia Regional Airport"
-  },
-  {
-    "code": "MBW",
-    "name": "Melbourne Moorabbin Airport"
   }
 ]
