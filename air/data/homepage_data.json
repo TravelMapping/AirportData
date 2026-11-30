@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T12:26:10.766594Z",
+  "generated_at": "2026-11-30T18:52:11.799943Z",
   "stats": {
-    "active_users": 55,
-    "airports_mapped": 673,
-    "total_visits": 5395
+    "active_users": 56,
+    "airports_mapped": 680,
+    "total_visits": 5449
   },
   "top_travelers": [
     {
@@ -27,7 +27,7 @@
       "rank": 1,
       "code": "DEN",
       "name": "Denver International Airport",
-      "visitor_count": 39
+      "visitor_count": 40
     },
     {
       "rank": 2,
@@ -43,39 +43,45 @@
     },
     {
       "rank": 2,
+      "code": "ORD",
+      "name": "O'Hare International Airport (Chicago, IL)",
+      "visitor_count": 37
+    },
+    {
+      "rank": 2,
       "code": "LAX",
       "name": "Los Angeles International Airport",
       "visitor_count": 37
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=spinoza\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">spinoza</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=roukan\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">roukan</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=presidentman\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">presidentman</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=M3200\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">M3200</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=cebarb98\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cebarb98</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=keithcavey\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">keithcavey</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=neptun\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">neptun</a> updated their flight map."
+    "<a href=\"/AirportData/air/web/user.html?user=keithcavey\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">keithcavey</a> joined the site as a new traveler!"
   ],
   "recently_added_airports": [
     {
-      "code": "BLL",
-      "name": "Billund Airport"
+      "code": "AYT",
+      "name": "Antalya International Airport"
     },
     {
-      "code": "EGS",
-      "name": "Egilsstaðir Airport"
+      "code": "BEG",
+      "name": "Belgrade Nikola Tesla Airport"
     },
     {
-      "code": "SPG",
-      "name": "Albert Whitted Airport"
+      "code": "CTU",
+      "name": "Chengdu Shuangliu International Airport"
     },
     {
-      "code": "MUL",
-      "name": "Spence Airport"
+      "code": "MYJ",
+      "name": "Matsuyama Airport"
     },
     {
-      "code": "ORL",
-      "name": "Orlando Executive Airport"
+      "code": "OLB",
+      "name": "Olbia Costa Smeralda Airport"
     }
   ]
 }

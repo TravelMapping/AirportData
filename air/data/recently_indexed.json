@@ -1,22 +1,22 @@
 [
   {
-    "code": "BLL",
-    "name": "Billund Airport"
+    "code": "AYT",
+    "name": "Antalya International Airport"
   },
   {
-    "code": "EGS",
-    "name": "Egilsstaðir Airport"
+    "code": "BEG",
+    "name": "Belgrade Nikola Tesla Airport"
   },
   {
-    "code": "SPG",
-    "name": "Albert Whitted Airport"
+    "code": "CTU",
+    "name": "Chengdu Shuangliu International Airport"
   },
   {
-    "code": "MUL",
-    "name": "Spence Airport"
+    "code": "MYJ",
+    "name": "Matsuyama Airport"
   },
   {
-    "code": "ORL",
-    "name": "Orlando Executive Airport"
+    "code": "OLB",
+    "name": "Olbia Costa Smeralda Airport"
   }
 ]

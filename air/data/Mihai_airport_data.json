@@ -271,6 +271,14 @@
     "visits": []
   },
   {
+    "code": "SJJ",
+    "name": "Sarajevo International Airport",
+    "lat": 43.8246,
+    "lon": 18.331499,
+    "country": "BIH",
+    "visits": []
+  },
+  {
     "code": "SBH",
     "name": "Gustaf III Airport (Gustavia)",
     "lat": 17.9044,
@@ -782,6 +790,14 @@
     "name": "Changsha Huanghua International Airport",
     "lat": 28.189199,
     "lon": 113.220001,
+    "country": "CHN",
+    "visits": []
+  },
+  {
+    "code": "CTU",
+    "name": "Chengdu Shuangliu International Airport",
+    "lat": 30.558257,
+    "lon": 103.945966,
     "country": "CHN",
     "visits": []
   },
@@ -1788,10 +1804,26 @@
     "visits": []
   },
   {
+    "code": "OLB",
+    "name": "Olbia Costa Smeralda Airport",
+    "lat": 40.898953,
+    "lon": 9.518457,
+    "country": "ITA",
+    "visits": []
+  },
+  {
     "code": "PSA",
     "name": "Pisa International Airport",
     "lat": 43.68389,
     "lon": 10.39278,
+    "country": "ITA",
+    "visits": []
+  },
+  {
+    "code": "TRN",
+    "name": "Turin Airport",
+    "lat": 45.200802,
+    "lon": 7.64963,
     "country": "ITA",
     "visits": []
   },
@@ -1903,6 +1935,14 @@
     "visits": [
       "D"
     ]
+  },
+  {
+    "code": "MYJ",
+    "name": "Matsuyama Airport",
+    "lat": 33.826893,
+    "lon": 132.700114,
+    "country": "JPN",
+    "visits": []
   },
   {
     "code": "NGO",
@@ -2674,6 +2714,14 @@
     "visits": []
   },
   {
+    "code": "BEG",
+    "name": "Belgrade Nikola Tesla Airport",
+    "lat": 44.818401,
+    "lon": 20.309099,
+    "country": "SRB",
+    "visits": []
+  },
+  {
     "code": "KSC",
     "name": "Ko\u0161ice International Airport",
     "lat": 48.6631,
@@ -2792,6 +2840,14 @@
     "visits": [
       "A"
     ]
+  },
+  {
+    "code": "AYT",
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "country": "TUR",
+    "visits": []
   },
   {
     "code": "DIY",
