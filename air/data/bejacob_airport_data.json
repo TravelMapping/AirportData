@@ -1155,7 +1155,9 @@
     "lat": 41.2974,
     "lon": 2.0833,
     "country": "ESP",
-    "visits": []
+    "visits": [
+      "D"
+    ]
   },
   {
     "code": "GRO",
@@ -2569,7 +2571,9 @@
     "lat": 38.7742,
     "lon": -9.1342,
     "country": "PRT",
-    "visits": []
+    "visits": [
+      "A"
+    ]
   },
   {
     "code": "OPO",
@@ -3624,7 +3628,10 @@
     "lat": 38.8058,
     "lon": -104.7008,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "COU",
@@ -4754,7 +4761,8 @@
     "country": "USA",
     "visits": [
       "A",
-      "D"
+      "D",
+      "L"
     ]
   },
   {
@@ -6308,7 +6316,9 @@
     "lat": 36.1983,
     "lon": -95.8881,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "L"
+    ]
   },
   {
     "code": "TUP",
