@@ -4267,7 +4267,9 @@
     "lat": 29.69,
     "lon": -82.2717,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "D"
+    ]
   },
   {
     "code": "GON",
