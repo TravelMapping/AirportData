@@ -7,6 +7,7 @@ AVL A D
 BNA A D 
 BOI A
 BOS A D L
+BUF A D
 BWI A D 
 BZN A D
 CHS A D
