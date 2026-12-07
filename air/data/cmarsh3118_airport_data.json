@@ -1833,7 +1833,10 @@
     "lat": 18.5036,
     "lon": -77.9133,
     "country": "JAM",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "JER",
@@ -5041,7 +5044,9 @@
     "lat": 30.2344,
     "lon": -81.6871,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "NLC",
@@ -5166,7 +5171,10 @@
     "lat": 41.9742,
     "lon": -87.9073,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "ORF",
@@ -5284,7 +5292,10 @@
     "lat": 26.9197,
     "lon": -81.9906,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "PGV",
@@ -5308,9 +5319,7 @@
     "lat": 26.78499985,
     "lon": -80.69339752,
     "country": "USA",
-    "visits": [
-      "D"
-    ]
+    "visits": []
   },
   {
     "code": "PHL",
@@ -5714,7 +5723,10 @@
     "lat": 28.774277,
     "lon": -81.234626,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "SFO",
