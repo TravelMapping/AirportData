@@ -3321,7 +3321,10 @@
     "lat": 42.9404,
     "lon": -78.7322,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "BUR",
