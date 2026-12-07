@@ -1,5 +1,9 @@
 [
   {
+    "code": "DJT",
+    "name": "President Donald J. Trump International Airport"
+  },
+  {
     "code": "AYT",
     "name": "Antalya International Airport"
   },
@@ -14,9 +18,5 @@
   {
     "code": "MYJ",
     "name": "Matsuyama Airport"
-  },
-  {
-    "code": "OLB",
-    "name": "Olbia Costa Smeralda Airport"
   }
 ]

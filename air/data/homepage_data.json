@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T00:53:57.859916Z",
+  "generated_at": "2026-12-07T01:49:58.351347Z",
   "stats": {
-    "active_users": 57,
-    "airports_mapped": 680,
-    "total_visits": 5479
+    "active_users": 58,
+    "airports_mapped": 681,
+    "total_visits": 5570
   },
   "top_travelers": [
     {
@@ -27,42 +27,40 @@
       "rank": 1,
       "code": "DEN",
       "name": "Denver International Airport",
-      "visitor_count": 40
+      "visitor_count": 41
     },
     {
       "rank": 2,
       "code": "ATL",
       "name": "Hartsfield–Jackson Atlanta International Airport",
-      "visitor_count": 37
+      "visitor_count": 38
     },
     {
       "rank": 2,
       "code": "MCO",
       "name": "Orlando International Airport",
-      "visitor_count": 37
+      "visitor_count": 38
     },
     {
       "rank": 2,
       "code": "ORD",
       "name": "O'Hare International Airport (Chicago, IL)",
-      "visitor_count": 37
-    },
-    {
-      "rank": 2,
-      "code": "LAX",
-      "name": "Los Angeles International Airport",
-      "visitor_count": 37
+      "visitor_count": 38
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=CMarsh\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">CMarsh</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=alhooks13\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">alhooks13</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=Jonkle\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">Jonkle</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=nikicakica\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">nikicakica</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=bejacob\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">bejacob</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=spinoza\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">spinoza</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=roukan\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">roukan</a> joined the site as a new traveler!"
+    "<a href=\"/AirportData/air/web/user.html?user=spinoza\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">spinoza</a> joined the site as a new traveler!"
   ],
   "recently_added_airports": [
+    {
+      "code": "DJT",
+      "name": "President Donald J. Trump International Airport"
+    },
     {
       "code": "AYT",
       "name": "Antalya International Airport"
@@ -78,10 +76,6 @@
     {
       "code": "MYJ",
       "name": "Matsuyama Airport"
-    },
-    {
-      "code": "OLB",
-      "name": "Olbia Costa Smeralda Airport"
     }
   ]
 }
