@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T02:28:06.597156Z",
+  "generated_at": "2026-12-07T16:08:33.098924Z",
   "stats": {
-    "active_users": 57,
+    "active_users": 58,
     "airports_mapped": 680,
-    "total_visits": 5486
+    "total_visits": 5524
   },
   "top_travelers": [
     {
@@ -33,34 +33,28 @@
       "rank": 2,
       "code": "ORD",
       "name": "O'Hare International Airport (Chicago, IL)",
-      "visitor_count": 38
+      "visitor_count": 39
     },
     {
       "rank": 3,
       "code": "ATL",
       "name": "Hartsfield–Jackson Atlanta International Airport",
-      "visitor_count": 37
+      "visitor_count": 38
     },
     {
       "rank": 3,
       "code": "MCO",
       "name": "Orlando International Airport",
-      "visitor_count": 37
-    },
-    {
-      "rank": 3,
-      "code": "LAX",
-      "name": "Los Angeles International Airport",
-      "visitor_count": 37
+      "visitor_count": 38
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=kf4lhp\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">kf4lhp</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=cmarsh3118\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cmarsh3118</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=alhooks13\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">alhooks13</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=Jonkle\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">Jonkle</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=nikicakica\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">nikicakica</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=bejacob\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">bejacob</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=spinoza\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">spinoza</a> joined the site as a new traveler!"
+    "<a href=\"/AirportData/air/web/user.html?user=bejacob\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">bejacob</a> updated their flight map."
   ],
   "recently_added_airports": [
     {
