@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T13:51:04.628841Z",
+  "generated_at": "2026-12-09T14:03:58.834156Z",
   "stats": {
     "active_users": 60,
     "airports_mapped": 687,
-    "total_visits": 5664
+    "total_visits": 5665
   },
   "top_travelers": [
     {
@@ -43,12 +43,12 @@
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mvak36\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mvak36</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=alhooks13\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">alhooks13</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mikeandkristie\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mikeandkristie</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=kf4lhp\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">kf4lhp</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=cmarsh3118\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cmarsh3118</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=Jonkle\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">Jonkle</a> updated their flight map."
+    "<a href=\"/AirportData/air/web/user.html?user=cmarsh3118\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cmarsh3118</a> updated their flight map."
   ],
   "recently_added_airports": [
     {
