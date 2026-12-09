@@ -4813,7 +4813,9 @@
     "lat": 35.04,
     "lon": -89.9819,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A"
+    ]
   },
   {
     "code": "MEV",

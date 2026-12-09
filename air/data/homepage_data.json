@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T01:15:10.964590Z",
+  "generated_at": "2026-12-09T10:43:41.285195Z",
   "stats": {
     "active_users": 59,
     "airports_mapped": 680,
-    "total_visits": 5576
+    "total_visits": 5577
   },
   "top_travelers": [
     {
@@ -49,10 +49,10 @@
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=alhooks13\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">alhooks13</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mikeandkristie\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mikeandkristie</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=kf4lhp\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">kf4lhp</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=cmarsh3118\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cmarsh3118</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=alhooks13\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">alhooks13</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=Jonkle\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">Jonkle</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=nikicakica\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">nikicakica</a> joined the site as a new traveler!"
   ],
