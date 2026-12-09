@@ -1580,10 +1580,34 @@
     "visits": []
   },
   {
+    "code": "BOM",
+    "name": "Chhatrapati Shivaji Maharaj International Airport",
+    "lat": 19.088699,
+    "lon": 72.867897,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "BPM",
+    "name": "Begumpet Airport",
+    "lat": 17.4531,
+    "lon": 78.467598,
+    "country": "IND",
+    "visits": []
+  },
+  {
     "code": "CCU",
     "name": "Netaji Subhas Chandra Bose International Airport (Kolkata)",
     "lat": 22.6528,
     "lon": 88.4413,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "COK",
+    "name": "Cochin International Airport",
+    "lat": 10.151047,
+    "lon": 76.400838,
     "country": "IND",
     "visits": []
   },
@@ -1616,6 +1640,38 @@
     "name": "Leh Kushok Bakula Rimpochee Airport",
     "lat": 34.135899,
     "lon": 77.546501,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "MAA",
+    "name": "Chennai International Airport",
+    "lat": 12.990005,
+    "lon": 80.169296,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "SAG",
+    "name": "Shirdi International Airport",
+    "lat": 19.689211,
+    "lon": 74.373655,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "TRV",
+    "name": "Thiruvananthapuram International Airport",
+    "lat": 8.481889,
+    "lon": 76.920029,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "VTZ",
+    "name": "Alluri Sitarama Raju International Airport (Vizag)",
+    "lat": 17.971512,
+    "lon": 83.503617,
     "country": "IND",
     "visits": []
   },

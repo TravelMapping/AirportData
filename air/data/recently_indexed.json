@@ -1,22 +1,22 @@
 [
   {
-    "code": "DJT",
-    "name": "President Donald J. Trump International Airport"
+    "code": "BOM",
+    "name": "Chhatrapati Shivaji Maharaj International Airport"
   },
   {
-    "code": "AYT",
-    "name": "Antalya International Airport"
+    "code": "BPM",
+    "name": "Begumpet Airport"
   },
   {
-    "code": "BEG",
-    "name": "Belgrade Nikola Tesla Airport"
+    "code": "COK",
+    "name": "Cochin International Airport"
   },
   {
-    "code": "CTU",
-    "name": "Chengdu Shuangliu International Airport"
+    "code": "MAA",
+    "name": "Chennai International Airport"
   },
   {
-    "code": "MYJ",
-    "name": "Matsuyama Airport"
+    "code": "SAG",
+    "name": "Shirdi International Airport"
   }
 ]
