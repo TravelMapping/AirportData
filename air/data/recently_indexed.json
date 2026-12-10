@@ -1,5 +1,9 @@
 [
   {
+    "code": "YDF",
+    "name": "Deer Lake Airport"
+  },
+  {
     "code": "BOM",
     "name": "Chhatrapati Shivaji Maharaj International Airport"
   },
@@ -14,9 +18,5 @@
   {
     "code": "MAA",
     "name": "Chennai International Airport"
-  },
-  {
-    "code": "SAG",
-    "name": "Shirdi International Airport"
   }
 ]

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T14:03:58.834156Z",
+  "generated_at": "2026-12-10T23:19:35.503331Z",
   "stats": {
-    "active_users": 60,
-    "airports_mapped": 687,
-    "total_visits": 5665
+    "active_users": 61,
+    "airports_mapped": 689,
+    "total_visits": 5770
   },
   "top_travelers": [
     {
@@ -27,30 +27,34 @@
       "rank": 1,
       "code": "DEN",
       "name": "Denver International Airport",
-      "visitor_count": 42
+      "visitor_count": 43
     },
     {
       "rank": 2,
       "code": "ATL",
       "name": "Hartsfield–Jackson Atlanta International Airport",
-      "visitor_count": 40
+      "visitor_count": 41
     },
     {
       "rank": 2,
       "code": "ORD",
       "name": "O'Hare International Airport (Chicago, IL)",
-      "visitor_count": 40
+      "visitor_count": 41
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=psiegel18\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">psiegel18</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mvak36\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mvak36</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=alhooks13\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">alhooks13</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mikeandkristie\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mikeandkristie</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=kf4lhp\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">kf4lhp</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=cmarsh3118\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cmarsh3118</a> updated their flight map."
+    "<a href=\"/AirportData/air/web/user.html?user=kf4lhp\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">kf4lhp</a> updated their flight map."
   ],
   "recently_added_airports": [
+    {
+      "code": "YDF",
+      "name": "Deer Lake Airport"
+    },
     {
       "code": "BOM",
       "name": "Chhatrapati Shivaji Maharaj International Airport"
@@ -66,10 +70,6 @@
     {
       "code": "MAA",
       "name": "Chennai International Airport"
-    },
-    {
-      "code": "SAG",
-      "name": "Shirdi International Airport"
     }
   ]
 }

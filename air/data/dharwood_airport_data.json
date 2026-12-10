@@ -494,6 +494,14 @@
     "visits": []
   },
   {
+    "code": "YDF",
+    "name": "Deer Lake Airport",
+    "lat": 49.208159,
+    "lon": -57.396147,
+    "country": "CAN",
+    "visits": []
+  },
+  {
     "code": "YEG",
     "name": "Edmonton International Airport",
     "lat": 53.31,
