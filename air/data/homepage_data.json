@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T23:19:35.503331Z",
+  "generated_at": "2026-12-12T11:07:53.069948Z",
   "stats": {
     "active_users": 61,
     "airports_mapped": 689,
-    "total_visits": 5770
+    "total_visits": 5779
   },
   "top_travelers": [
     {
@@ -43,7 +43,7 @@
     }
   ],
   "recent_updates": [
-    "<a href=\"/AirportData/air/web/user.html?user=psiegel18\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">psiegel18</a> joined the site as a new traveler!",
+    "<a href=\"/AirportData/air/web/user.html?user=psiegel18\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">psiegel18</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mvak36\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mvak36</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=alhooks13\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">alhooks13</a> updated their flight map.",
