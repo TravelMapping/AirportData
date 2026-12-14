@@ -1,5 +1,9 @@
 [
   {
+    "code": "BKF",
+    "name": "Lake Brooks Seaplane Base"
+  },
+  {
     "code": "YDF",
     "name": "Deer Lake Airport"
   },
@@ -14,9 +18,5 @@
   {
     "code": "COK",
     "name": "Cochin International Airport"
-  },
-  {
-    "code": "MAA",
-    "name": "Chennai International Airport"
   }
 ]
