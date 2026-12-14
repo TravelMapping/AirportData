@@ -1377,7 +1377,10 @@
     "lat": 51.1536,
     "lon": -0.1822,
     "country": "GBR",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "LHR",
@@ -3165,7 +3168,9 @@
     "lat": 47.527042,
     "lon": -122.29995,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "BGM",
@@ -3392,7 +3397,9 @@
     "lat": 40.915,
     "lon": -81.4437,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "D"
+    ]
   },
   {
     "code": "CDB",
@@ -3468,6 +3475,16 @@
     "lon": -84.4725,
     "country": "USA",
     "visits": []
+  },
+  {
+    "code": "CKB",
+    "name": "North Central West Virginia Airport",
+    "lat": 39.2966,
+    "lon": -80.228104,
+    "country": "USA",
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "CLE",
@@ -3615,7 +3632,9 @@
     "lat": 39.0533,
     "lon": -84.663,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A"
+    ]
   },
   {
     "code": "CWA",
@@ -3983,7 +4002,9 @@
     "lat": 26.0726,
     "lon": -80.1527,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A"
+    ]
   },
   {
     "code": "FLO",
@@ -5075,7 +5096,9 @@
     "lat": 33.6797,
     "lon": -78.9283,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "NIP",
@@ -5261,7 +5284,9 @@
     "lat": 47.9061,
     "lon": -122.2814,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "PAH",
@@ -5589,6 +5614,16 @@
     "lon": -119.7681,
     "country": "USA",
     "visits": []
+  },
+  {
+    "code": "RNT",
+    "name": "Renton Municipal Airport",
+    "lat": 47.4930992126,
+    "lon": -122.216003418,
+    "country": "USA",
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "ROA",

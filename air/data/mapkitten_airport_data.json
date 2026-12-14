@@ -3462,6 +3462,14 @@
     "visits": []
   },
   {
+    "code": "CKB",
+    "name": "North Central West Virginia Airport",
+    "lat": 39.2966,
+    "lon": -80.228104,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "CLE",
     "name": "Cleveland Hopkins International Airport",
     "lat": 41.4075,
@@ -5560,6 +5568,14 @@
     "name": "Reno\u2013Tahoe International Airport",
     "lat": 39.4992,
     "lon": -119.7681,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "RNT",
+    "name": "Renton Municipal Airport",
+    "lat": 47.4930992126,
+    "lon": -122.216003418,
     "country": "USA",
     "visits": []
   },

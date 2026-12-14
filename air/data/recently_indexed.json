@@ -1,5 +1,13 @@
 [
   {
+    "code": "CKB",
+    "name": "North Central West Virginia Airport"
+  },
+  {
+    "code": "RNT",
+    "name": "Renton Municipal Airport"
+  },
+  {
     "code": "BKF",
     "name": "Lake Brooks Seaplane Base"
   },
@@ -10,13 +18,5 @@
   {
     "code": "BOM",
     "name": "Chhatrapati Shivaji Maharaj International Airport"
-  },
-  {
-    "code": "BPM",
-    "name": "Begumpet Airport"
-  },
-  {
-    "code": "COK",
-    "name": "Cochin International Airport"
   }
 ]

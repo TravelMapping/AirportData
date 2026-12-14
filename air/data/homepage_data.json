@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T02:42:00.021256Z",
+  "generated_at": "2026-12-14T03:21:10.306642Z",
   "stats": {
     "active_users": 62,
     "airports_mapped": 691,
-    "total_visits": 5855
+    "total_visits": 5860
   },
   "top_travelers": [
     {
@@ -43,14 +43,22 @@
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=gpw\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">gpw</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=natlparkfan\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">natlparkfan</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=psiegel18\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">psiegel18</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mvak36\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mvak36</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=alhooks13\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">alhooks13</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=mikeandkristie\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mikeandkristie</a> joined the site as a new traveler!"
+    "<a href=\"/AirportData/air/web/user.html?user=alhooks13\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">alhooks13</a> updated their flight map."
   ],
   "recently_added_airports": [
+    {
+      "code": "CKB",
+      "name": "North Central West Virginia Airport"
+    },
+    {
+      "code": "RNT",
+      "name": "Renton Municipal Airport"
+    },
     {
       "code": "BKF",
       "name": "Lake Brooks Seaplane Base"
@@ -62,14 +70,6 @@
     {
       "code": "BOM",
       "name": "Chhatrapati Shivaji Maharaj International Airport"
-    },
-    {
-      "code": "BPM",
-      "name": "Begumpet Airport"
-    },
-    {
-      "code": "COK",
-      "name": "Cochin International Airport"
     }
   ]
 }
