@@ -1,5 +1,13 @@
 [
   {
+    "code": "AUG",
+    "name": "Augusta State Airport"
+  },
+  {
+    "code": "SFM",
+    "name": "Sanford Seacoast Regional Airport"
+  },
+  {
     "code": "CKB",
     "name": "North Central West Virginia Airport"
   },
@@ -10,13 +18,5 @@
   {
     "code": "BKF",
     "name": "Lake Brooks Seaplane Base"
-  },
-  {
-    "code": "YDF",
-    "name": "Deer Lake Airport"
-  },
-  {
-    "code": "BOM",
-    "name": "Chhatrapati Shivaji Maharaj International Airport"
   }
 ]

@@ -3097,6 +3097,14 @@
     "visits": []
   },
   {
+    "code": "AUG",
+    "name": "Augusta State Airport",
+    "lat": 44.320598602299995,
+    "lon": -69.7973022461,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "AUS",
     "name": "Austin\u2013Bergstrom International Airport",
     "lat": 30.1944,
@@ -5823,6 +5831,14 @@
     "name": "Orlando Sanford International Airport",
     "lat": 28.774277,
     "lon": -81.234626,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "SFM",
+    "name": "Sanford Seacoast Regional Airport",
+    "lat": 43.393901824951,
+    "lon": -70.708000183105,
     "country": "USA",
     "visits": []
   },
