@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T15:37:33.712521Z",
+  "generated_at": "2026-12-16T21:14:58.192773Z",
   "stats": {
     "active_users": 63,
     "airports_mapped": 692,
-    "total_visits": 5922
+    "total_visits": 5923
   },
   "top_travelers": [
     {
@@ -43,11 +43,11 @@
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=gpw\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">gpw</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=fwydriver405\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">fwydriver405</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=natlparkfan\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">natlparkfan</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=psiegel18\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">psiegel18</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mvak36\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mvak36</a> joined the site as a new traveler!"
   ],
   "recently_added_airports": [
