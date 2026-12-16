@@ -3978,7 +3978,9 @@
     "lat": 39.826099,
     "lon": -84.048302,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "FFT",
@@ -4616,7 +4618,9 @@
     "lat": 39.813801,
     "lon": -82.927803,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "LEX",
@@ -5437,7 +5441,9 @@
     "lat": 39.3451,
     "lon": -81.439201,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "PLN",
