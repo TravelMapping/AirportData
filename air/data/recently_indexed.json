@@ -1,5 +1,9 @@
 [
   {
+    "code": "BKG",
+    "name": "Branson Airport"
+  },
+  {
     "code": "AUG",
     "name": "Augusta State Airport"
   },
@@ -14,9 +18,5 @@
   {
     "code": "RNT",
     "name": "Renton Municipal Airport"
-  },
-  {
-    "code": "BKF",
-    "name": "Lake Brooks Seaplane Base"
   }
 ]

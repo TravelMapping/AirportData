@@ -3234,6 +3234,14 @@
     "visits": []
   },
   {
+    "code": "BKG",
+    "name": "Branson Airport",
+    "lat": 36.532082,
+    "lon": -93.200544,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "BKX",
     "name": "Brookings Regional Airport",
     "lat": 44.304798,
