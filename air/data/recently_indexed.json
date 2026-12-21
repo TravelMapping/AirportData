@@ -1,22 +1,22 @@
 [
   {
-    "code": "BKG",
-    "name": "Branson Airport"
+    "code": "CTA",
+    "name": "Catania-Fontanarossa Airport"
   },
   {
-    "code": "AUG",
-    "name": "Augusta State Airport"
+    "code": "DET",
+    "name": "Coleman A. Young Municipal Airport"
   },
   {
-    "code": "SFM",
-    "name": "Sanford Seacoast Regional Airport"
+    "code": "KOJ",
+    "name": "Kagoshima Airport"
   },
   {
-    "code": "CKB",
-    "name": "North Central West Virginia Airport"
+    "code": "OAX",
+    "name": "Xoxocotlán International Airport"
   },
   {
-    "code": "RNT",
-    "name": "Renton Municipal Airport"
+    "code": "PVA",
+    "name": "El Embrujo Airport"
   }
 ]

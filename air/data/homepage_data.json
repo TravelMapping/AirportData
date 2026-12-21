@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T12:14:22.246542Z",
+  "generated_at": "2026-12-21T23:55:23.078758Z",
   "stats": {
-    "active_users": 64,
-    "airports_mapped": 694,
-    "total_visits": 5955
+    "active_users": 65,
+    "airports_mapped": 700,
+    "total_visits": 6046
   },
   "top_travelers": [
     {
@@ -33,43 +33,43 @@
       "rank": 2,
       "code": "ATL",
       "name": "Hartsfield–Jackson Atlanta International Airport",
-      "visitor_count": 44
+      "visitor_count": 45
     },
     {
       "rank": 2,
       "code": "ORD",
       "name": "O'Hare International Airport (Chicago, IL)",
-      "visitor_count": 44
+      "visitor_count": 45
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=mojavenc\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mojavenc</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=ozarkman417\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ozarkman417</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=gpw\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">gpw</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=fwydriver405\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">fwydriver405</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=natlparkfan\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">natlparkfan</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=psiegel18\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">psiegel18</a> updated their flight map."
+    "<a href=\"/AirportData/air/web/user.html?user=natlparkfan\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">natlparkfan</a> joined the site as a new traveler!"
   ],
   "recently_added_airports": [
     {
-      "code": "BKG",
-      "name": "Branson Airport"
+      "code": "CTA",
+      "name": "Catania-Fontanarossa Airport"
     },
     {
-      "code": "AUG",
-      "name": "Augusta State Airport"
+      "code": "DET",
+      "name": "Coleman A. Young Municipal Airport"
     },
     {
-      "code": "SFM",
-      "name": "Sanford Seacoast Regional Airport"
+      "code": "KOJ",
+      "name": "Kagoshima Airport"
     },
     {
-      "code": "CKB",
-      "name": "North Central West Virginia Airport"
+      "code": "OAX",
+      "name": "Xoxocotlán International Airport"
     },
     {
-      "code": "RNT",
-      "name": "Renton Municipal Airport"
+      "code": "PVA",
+      "name": "El Embrujo Airport"
     }
   ]
 }

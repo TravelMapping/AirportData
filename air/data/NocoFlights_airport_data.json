@@ -872,6 +872,14 @@
     "visits": []
   },
   {
+    "code": "PVA",
+    "name": "El Embrujo Airport",
+    "lat": 13.357461,
+    "lon": -81.357977,
+    "country": "COL",
+    "visits": []
+  },
+  {
     "code": "LIR",
     "name": "Daniel Oduber Quir\u00f3s International Airport (Liberia)",
     "lat": 10.5933,
@@ -1768,6 +1776,14 @@
     "visits": []
   },
   {
+    "code": "CTA",
+    "name": "Catania-Fontanarossa Airport",
+    "lat": 37.466801,
+    "lon": 15.0664,
+    "country": "ITA",
+    "visits": []
+  },
+  {
     "code": "FCO",
     "name": "Leonardo da Vinci\u2013Fiumicino Airport",
     "lat": 41.8003,
@@ -1932,6 +1948,14 @@
     "name": "Kansai International Airport",
     "lat": 34.4306,
     "lon": 135.2303,
+    "country": "JPN",
+    "visits": []
+  },
+  {
+    "code": "KOJ",
+    "name": "Kagoshima Airport",
+    "lat": 31.8034,
+    "lon": 130.718994,
     "country": "JPN",
     "visits": []
   },
@@ -2188,6 +2212,14 @@
     "name": "Monterrey International Airport",
     "lat": 25.7783,
     "lon": -100.1064,
+    "country": "MEX",
+    "visits": []
+  },
+  {
+    "code": "OAX",
+    "name": "Xoxocotl\u00e1n International Airport",
+    "lat": 16.998773,
+    "lon": -96.726092,
     "country": "MEX",
     "visits": []
   },
@@ -3692,6 +3724,14 @@
       "A",
       "D"
     ]
+  },
+  {
+    "code": "DET",
+    "name": "Coleman A. Young Municipal Airport",
+    "lat": 42.40919876,
+    "lon": -83.00990295,
+    "country": "USA",
+    "visits": []
   },
   {
     "code": "DFW",
