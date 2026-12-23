@@ -1465,9 +1465,7 @@
     "lat": 57.7052,
     "lon": -3.33917,
     "country": "GBR",
-    "visits": [
-      "X"
-    ]
+    "visits": []
   },
   {
     "code": "LTN",
@@ -2553,9 +2551,7 @@
     "lat": -14.854,
     "lon": -74.961502,
     "country": "PER",
-    "visits": [
-      "X"
-    ]
+    "visits": []
   },
   {
     "code": "CEB",
@@ -5336,9 +5332,7 @@
     "lat": 36.0833,
     "lon": -119.9833,
     "country": "USA",
-    "visits": [
-      "X"
-    ]
+    "visits": []
   },
   {
     "code": "NOL",
@@ -5354,9 +5348,7 @@
     "lat": 36.8181,
     "lon": -76.0356,
     "country": "USA",
-    "visits": [
-      "X"
-    ]
+    "visits": []
   },
   {
     "code": "NUW",
@@ -5364,9 +5356,7 @@
     "lat": 48.3642,
     "lon": -122.6542,
     "country": "USA",
-    "visits": [
-      "X"
-    ]
+    "visits": []
   },
   {
     "code": "OAJ",
@@ -5390,9 +5380,7 @@
     "lat": 41.119307,
     "lon": -95.90851,
     "country": "USA",
-    "visits": [
-      "X"
-    ]
+    "visits": []
   },
   {
     "code": "OGG",
@@ -5416,7 +5404,9 @@
     "lat": 35.3931,
     "lon": -97.6008,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "OMA",
