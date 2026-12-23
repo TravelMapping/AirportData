@@ -51,7 +51,7 @@ LAX A D L
 LGA L
 LHR L
 # RAF Lossiemouth
-LMO X
+#LMO X
 MCI A D
 MCO A D L
 # Harrisburg PA
@@ -69,20 +69,22 @@ MSY A D
 # NAS JAX
 NIP X
 # NAS Lemoore
-NLC X
+#NLC X
 # NAS Oceana
-NTU X
+#NTU X
 # NAS Whidbey Island
-NUW X
+#NUW X
 # Cecil Airport (Jacksonville)
-NZC X
+#NZC X
 # Offutt AFB
-OFF X
+#OFF X
+OKC X
 OMA A D
 ORD A D L
 ORF A D
 PBI A
 PDX A D
+# Newport News
 PHF A
 PHL L
 PHX A D L
