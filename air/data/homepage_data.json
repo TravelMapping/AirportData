@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T23:55:23.078758Z",
+  "generated_at": "2026-12-23T20:35:24.016838Z",
   "stats": {
-    "active_users": 65,
-    "airports_mapped": 700,
-    "total_visits": 6046
+    "active_users": 66,
+    "airports_mapped": 706,
+    "total_visits": 6087
   },
   "top_travelers": [
     {
@@ -43,33 +43,33 @@
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=missbatz\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">missbatz</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=mojavenc\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mojavenc</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=ozarkman417\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ozarkman417</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=gpw\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">gpw</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=fwydriver405\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">fwydriver405</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=natlparkfan\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">natlparkfan</a> joined the site as a new traveler!"
+    "<a href=\"/AirportData/air/web/user.html?user=fwydriver405\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">fwydriver405</a> joined the site as a new traveler!"
   ],
   "recently_added_airports": [
     {
-      "code": "CTA",
-      "name": "Catania-Fontanarossa Airport"
+      "code": "ALC",
+      "name": "Alicante-Elche Miguel Hernández Airport"
     },
     {
-      "code": "DET",
-      "name": "Coleman A. Young Municipal Airport"
+      "code": "CGN",
+      "name": "Cologne Bonn Airport"
     },
     {
-      "code": "KOJ",
-      "name": "Kagoshima Airport"
+      "code": "EXT",
+      "name": "Exeter International Airport"
     },
     {
-      "code": "OAX",
-      "name": "Xoxocotlán International Airport"
+      "code": "FUE",
+      "name": "Fuerteventura Airport"
     },
     {
-      "code": "PVA",
-      "name": "El Embrujo Airport"
+      "code": "IBZ",
+      "name": "Ibiza Airport"
     }
   ]
 }

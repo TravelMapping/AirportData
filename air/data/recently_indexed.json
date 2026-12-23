@@ -1,22 +1,22 @@
 [
   {
-    "code": "CTA",
-    "name": "Catania-Fontanarossa Airport"
+    "code": "ALC",
+    "name": "Alicante-Elche Miguel Hernández Airport"
   },
   {
-    "code": "DET",
-    "name": "Coleman A. Young Municipal Airport"
+    "code": "CGN",
+    "name": "Cologne Bonn Airport"
   },
   {
-    "code": "KOJ",
-    "name": "Kagoshima Airport"
+    "code": "EXT",
+    "name": "Exeter International Airport"
   },
   {
-    "code": "OAX",
-    "name": "Xoxocotlán International Airport"
+    "code": "FUE",
+    "name": "Fuerteventura Airport"
   },
   {
-    "code": "PVA",
-    "name": "El Embrujo Airport"
+    "code": "IBZ",
+    "name": "Ibiza Airport"
   }
 ]

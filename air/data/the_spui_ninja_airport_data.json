@@ -963,6 +963,14 @@
     "visits": []
   },
   {
+    "code": "CGN",
+    "name": "Cologne Bonn Airport",
+    "lat": 50.865898,
+    "lon": 7.14274,
+    "country": "DEU",
+    "visits": []
+  },
+  {
     "code": "DUS",
     "name": "D\u00fcsseldorf Airport",
     "lat": 51.2894,
@@ -1125,6 +1133,14 @@
     "visits": []
   },
   {
+    "code": "ALC",
+    "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport",
+    "lat": 38.2822,
+    "lon": -0.558156,
+    "country": "ESP",
+    "visits": []
+  },
+  {
     "code": "BCN",
     "name": "Barcelona\u2013El Prat Airport",
     "lat": 41.2974,
@@ -1133,10 +1149,26 @@
     "visits": []
   },
   {
+    "code": "FUE",
+    "name": "Fuerteventura Airport",
+    "lat": 28.4527,
+    "lon": -13.8638,
+    "country": "ESP",
+    "visits": []
+  },
+  {
     "code": "GRO",
     "name": "Girona\u2013Costa Brava Airport",
     "lat": 41.900833,
     "lon": 2.760556,
+    "country": "ESP",
+    "visits": []
+  },
+  {
+    "code": "IBZ",
+    "name": "Ibiza Airport",
+    "lat": 38.872898,
+    "lon": 1.37312,
     "country": "ESP",
     "visits": []
   },
@@ -1349,6 +1381,14 @@
     "visits": []
   },
   {
+    "code": "EXT",
+    "name": "Exeter International Airport",
+    "lat": 50.734261,
+    "lon": -3.413984,
+    "country": "GBR",
+    "visits": []
+  },
+  {
     "code": "GLA",
     "name": "Glasgow International Airport",
     "lat": 55.8651,
@@ -1361,6 +1401,14 @@
     "name": "Kirkwall Airport",
     "lat": 58.9581,
     "lon": -2.9006,
+    "country": "GBR",
+    "visits": []
+  },
+  {
+    "code": "LBA",
+    "name": "Leeds Bradford Airport",
+    "lat": 53.865898,
+    "lon": -1.66057,
     "country": "GBR",
     "visits": []
   },
@@ -1473,6 +1521,14 @@
     "name": "Chania International Airport",
     "lat": 35.531207,
     "lon": 24.150673,
+    "country": "GRC",
+    "visits": []
+  },
+  {
+    "code": "ZTH",
+    "name": "Zakynthos International Airport \"Dionysios Solomos\"",
+    "lat": 37.7509,
+    "lon": 20.8843,
     "country": "GRC",
     "visits": []
   },
