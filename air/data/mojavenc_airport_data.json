@@ -888,10 +888,7 @@
     "lat": 13.357461,
     "lon": -81.357977,
     "country": "COL",
-    "visits": [
-      "A",
-      "D"
-    ]
+    "visits": []
   },
   {
     "code": "LIR",
@@ -2012,7 +2009,10 @@
     "lat": 35.5494,
     "lon": 139.7798,
     "country": "JPN",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "ITM",
@@ -2316,7 +2316,10 @@
     "lat": 20.679913,
     "lon": -105.254391,
     "country": "MEX",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "QRO",
@@ -3834,9 +3837,7 @@
     "lat": 42.40919876,
     "lon": -83.00990295,
     "country": "USA",
-    "visits": [
-      "L"
-    ]
+    "visits": []
   },
   {
     "code": "DFW",
@@ -3903,7 +3904,9 @@
     "lat": 42.2162,
     "lon": -83.3554,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "L"
+    ]
   },
   {
     "code": "DUT",
@@ -4385,7 +4388,10 @@
     "lat": 45.540401,
     "lon": -122.949997,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "HLN",
@@ -4912,7 +4918,10 @@
     "lat": 28.4312,
     "lon": -81.3081,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "MDT",
@@ -5378,10 +5387,7 @@
     "lat": 28.5455,
     "lon": -81.332901,
     "country": "USA",
-    "visits": [
-      "A",
-      "D"
-    ]
+    "visits": []
   },
   {
     "code": "OSU",
@@ -5934,7 +5940,9 @@
     "lat": 37.6213,
     "lon": -122.379,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A"
+    ]
   },
   {
     "code": "SGF",
@@ -6441,10 +6449,7 @@
     "lat": 21.2139,
     "lon": 105.8031,
     "country": "VNM",
-    "visits": [
-      "A",
-      "D"
-    ]
+    "visits": []
   },
   {
     "code": "PQC",
