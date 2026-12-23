@@ -1,22 +1,22 @@
 [
   {
-    "code": "ADL",
-    "name": "Adelaide International Airport"
+    "code": "ALC",
+    "name": "Alicante-Elche Miguel Hernández Airport"
   },
   {
-    "code": "AMD",
-    "name": "Sardar Vallabh Patel International Airport"
+    "code": "CGN",
+    "name": "Cologne Bonn Airport"
   },
   {
-    "code": "EBB",
-    "name": "Entebbe International Airport"
+    "code": "EXT",
+    "name": "Exeter International Airport"
   },
   {
-    "code": "EMA",
-    "name": "East Midlands Airport"
+    "code": "FUE",
+    "name": "Fuerteventura Airport"
   },
   {
-    "code": "FDF",
-    "name": "Martinique Aimé Césaire International Airport"
+    "code": "IBZ",
+    "name": "Ibiza Airport"
   }
 ]

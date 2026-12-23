@@ -1,0 +1,136 @@
+#Last updated 2026-12-14
+
+#Canada
+
+#Halifax area
+#International (no FAA tier)
+YHZ A D
+
+#United Kingdom
+
+#London area
+#International (no FAA tier)
+LHR A D
+
+#United States of America
+
+#Atlanta area
+#Large hub
+ATL D L
+
+#Bangor area
+#Nonhub
+BGR A D
+
+#Boston area
+#Large hub
+BOS A D
+
+#Central Maine
+#Nonhub
+AUG X
+
+#Charleston area
+#Medium hub
+CHS D
+
+#Charlotte area
+#Large hub
+CLT A
+
+#Chicago area
+#Large hub
+ORD A D L
+
+#Cleveland area
+#Medium hub
+CLE A D
+
+#Columbus area
+#Medium hub
+CMH D
+
+#Denver area
+#Large hub
+DEN A D L
+
+#Hartford area
+#Medium hub
+BDL A
+
+#Los Angeles area
+#Small hub
+LGB D
+
+#Minneapolis–St Paul area
+#Large hub
+MSP L
+
+#New Hampshire Seacoast
+#Nonhub
+PSM X
+
+#New York City area
+#Large hub
+EWR A D L
+JFK A D
+LGA A D L
+#Small hub
+ISP A
+
+#Omaha area
+#Medium hub
+OMA D
+
+#Orlando area
+#Large hub
+MCO A D
+
+#Philadelphia area
+#Large hub
+PHL A D L
+
+#Providence area
+#Small hub
+PVD X
+
+#Raleigh–Durham area
+#Medium hub
+RDU A
+
+#Richmond area
+#Small hub
+RIC A D
+
+#Roanoke area
+#Nonhub
+ROA D
+
+#Salt Lake City area
+#Large hub
+SLC L
+
+#San Francisco Bay Area
+#Large hub
+SFO A D
+#Medium hub
+SJC A D
+
+#Southern Maine
+#Small hub
+PWM A D
+#General aviation
+SFM A D
+
+#Southern New Hampshire
+#Small hub
+MHT A D
+
+#Southwest Florida
+#Medium hub
+RSW A D
+
+#Washington, DC area
+#Large hub
+BWI A D L
+DCA A D L

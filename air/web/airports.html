@@ -100,6 +100,12 @@
       color: #4a5568;
     }
 
+    .map-filter-label {
+      font-weight: 600;
+      color: #4a5568;
+      white-space: nowrap;
+    }
+
     select {
       padding: 0.5rem 2rem 0.5rem 0.75rem;
       font-size: 1rem;
@@ -133,6 +139,11 @@
       border-radius: 8px;
       box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
       border: 1px solid #cbd5e0;
+    }
+
+    /* Keep bottom-left legend above long attribution text */
+    #map .leaflet-bottom.leaflet-left {
+      margin-bottom: 28px;
     }
 
     /* Elegant Tables Styling matching user.html */
@@ -256,6 +267,9 @@
     .site-footer a:hover {
       text-decoration: underline;
     }
+    .map-filter-controls label {
+      white-space: nowrap;
+    }
   </style>
 </head>
 <body>
@@ -284,6 +298,13 @@
       <span id="visitCount" style="display: none;"></span>
     </div>
 
+    <div class="controls-container map-filter-controls" role="group" aria-labelledby="mapFilterLabel">
+      <span id="mapFilterLabel" class="map-filter-label">Show on map</span>
+      <label><input type="radio" name="mapFilter" value="all" checked> All airports</label>
+      <label><input type="radio" name="mapFilter" value="top10"> Top 10 visited airports</label>
+      <label><input type="radio" name="mapFilter" value="one"> Airports with one user visit</label>
+    </div>
+    
     <div id="map"></div>
 
     <div id="globalTableContainer" class="table-container" style="display: none;">

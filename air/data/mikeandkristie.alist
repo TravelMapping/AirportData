@@ -1,0 +1,34 @@
+# N can be any of the following codes: A (for arrival), D (for departure), and L (for layover).
+
+ABQ D
+ANC A
+ATL L
+BWI L
+CLT L
+MDW L
+DAL L
+DEN A D
+EUG A D
+GST A D
+ITO A D
+HNL A D L
+IAH L
+JNU D L
+KOA A D
+MCI L
+LAS A D
+LIH A D
+LAX L
+MAF A D
+BNA L
+OMA L
+MCO L
+PHL L
+PHX A D
+RDU A D
+SLC A D L
+SAN A D
+SFO L
+SEA A D L
+YVR D
+IAD L
