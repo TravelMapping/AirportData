@@ -1,5 +1,9 @@
 [
   {
+    "code": "SVG",
+    "name": "Stavanger Airport, Sola"
+  },
+  {
     "code": "ALC",
     "name": "Alicante-Elche Miguel Hernández Airport"
   },
@@ -14,9 +18,5 @@
   {
     "code": "FUE",
     "name": "Fuerteventura Airport"
-  },
-  {
-    "code": "IBZ",
-    "name": "Ibiza Airport"
   }
 ]

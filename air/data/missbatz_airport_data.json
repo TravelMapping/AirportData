@@ -960,7 +960,10 @@
     "lat": 52.361738,
     "lon": 13.502341,
     "country": "DEU",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "CGN",
@@ -969,7 +972,9 @@
     "lon": 7.14274,
     "country": "DEU",
     "visits": [
-      "#Flixbus",
+      "#",
+      "Flixbus",
+      "Pickup",
       "X"
     ]
   },
@@ -1060,7 +1065,9 @@
     "lat": 55.6136,
     "lon": 12.645,
     "country": "DNK",
-    "visits": []
+    "visits": [
+      "L"
+    ]
   },
   {
     "code": "PUJ",
@@ -2498,7 +2505,20 @@
     "lat": 60.1976,
     "lon": 11.1004,
     "country": "NOR",
-    "visits": []
+    "visits": [
+      "L"
+    ]
+  },
+  {
+    "code": "SVG",
+    "name": "Stavanger Airport, Sola",
+    "lat": 58.876701,
+    "lon": 5.63778,
+    "country": "NOR",
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "AKL",

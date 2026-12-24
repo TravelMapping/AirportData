@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T22:30:10.949487Z",
+  "generated_at": "2026-12-24T00:06:16.663397Z",
   "stats": {
     "active_users": 66,
-    "airports_mapped": 704,
-    "total_visits": 6090
+    "airports_mapped": 705,
+    "total_visits": 6096
   },
   "top_travelers": [
     {
@@ -43,14 +43,18 @@
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=missbatz\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">missbatz</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=ntallyn\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ntallyn</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mojavenc\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mojavenc</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=missbatz\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">missbatz</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=ozarkman417\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ozarkman417</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=gpw\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">gpw</a> updated their flight map."
   ],
   "recently_added_airports": [
+    {
+      "code": "SVG",
+      "name": "Stavanger Airport, Sola"
+    },
     {
       "code": "ALC",
       "name": "Alicante-Elche Miguel Hernández Airport"
@@ -66,10 +70,6 @@
     {
       "code": "FUE",
       "name": "Fuerteventura Airport"
-    },
-    {
-      "code": "IBZ",
-      "name": "Ibiza Airport"
     }
   ]
 }

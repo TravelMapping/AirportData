@@ -2474,6 +2474,14 @@
     "visits": []
   },
   {
+    "code": "SVG",
+    "name": "Stavanger Airport, Sola",
+    "lat": 58.876701,
+    "lon": 5.63778,
+    "country": "NOR",
+    "visits": []
+  },
+  {
     "code": "AKL",
     "name": "Auckland International Airport",
     "lat": -37.0048,
