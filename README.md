@@ -2,7 +2,7 @@
 
 The current site is found here: https://airport.travelmapping.net/AirportData/air/web/index.html
 
-<img align="left" width="100" height="100" src="https://travelmapping.github.io/AirportData/images/slc.jpg"> The current output is simple: symbols at airports worldwide that show a user's visits to that airport. Users who have departed an airport will see a green upward-pointing triangle, and users who have arrived at an airport will see one in red pointing downward. Airports where users experienced a layover (with or without a plane change) appear as a blue circle surrounding the triangles.
+<img align="left" width="100" src="https://travelmapping.github.io/AirportData/images/slc.jpg"> The current output is simple: symbols at airports worldwide that show a user's visits to that airport. Users who have departed an airport will see a green upward-pointing triangle, and users who have arrived at an airport will see one in red pointing downward. Airports where users experienced a layover (with or without a plane change) appear as a blue circle surrounding the triangles.
 
 ## How to create a map
 
@@ -60,14 +60,16 @@ Open a pull request from that branch to TravelMapping/AirportData:master. Check 
 
 For experienced Git users, a typical local workflow is:
 
-sh
-### In your clone of your fork, where origin points to your fork:
+```sh
+# In your clone of your fork, where origin points to your fork:
 git fetch https://github.com/TravelMapping/AirportData.git master
 git switch -c update-my-alist FETCH_HEAD
-### Edit air/data/[username].alist, then:
+# Edit air/data/[username].alist, then:
 git add air/data/[username].alist
 git commit -m "Update my airport list"
 git push -u origin update-my-alist
+```
+
 Then open a pull request from your fork’s update-my-alist branch to TravelMapping/AirportData:master. Choose a new branch name for each update. You do not need to generate or commit JSON files; processing happens after the pull request is merged.
 
 If a pull request already includes generated files, start a new branch from the latest TravelMapping/AirportData:master, apply only your .alist changes to it, and open a replacement pull request. Check that the replacement contains only your file before closing the original.
