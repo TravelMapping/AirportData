@@ -61,10 +61,10 @@ Open a pull request from that branch to TravelMapping/AirportData:master. Check 
 For experienced Git users, a typical local workflow is:
 
 sh
-# In your clone of your fork, where origin points to your fork:
+### In your clone of your fork, where origin points to your fork:
 git fetch https://github.com/TravelMapping/AirportData.git master
 git switch -c update-my-alist FETCH_HEAD
-# Edit air/data/[username].alist, then:
+### Edit air/data/[username].alist, then:
 git add air/data/[username].alist
 git commit -m "Update my airport list"
 git push -u origin update-my-alist
