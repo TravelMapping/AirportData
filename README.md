@@ -1,8 +1,8 @@
-# Airport Mapping (updated 2026-06-17)
+# Airport Mapping (updated 2026-12-23)
 
-This is a very early form of a TravelMapping-adjacent idea for mapping airports visited. The current site is found here: https://tmairports.teresco.org/AirportData/air/web/index.html
+The current site is found here: https://airport.travelmapping.net/AirportData/air/web/index.html
 
-<img align="left" width="100" height="100" src="https://travelmapping.github.io/AirportData/images/LAX(3).png"> The current output is simple: symbols at airports worldwide that show a user's visits to that airport. Users who have departed an airport will see a green upward-pointing triangle, and users who have arrived at an airport will see one in red pointing downward. Airports where users experienced a layover (with or without a plane change) appear as a blue circle surrounding the triangles.
+<img align="left" width="100" height="100" src="https://travelmapping.github.io/AirportData/images/slc.jpg"> The current output is simple: symbols at airports worldwide that show a user's visits to that airport. Users who have departed an airport will see a green upward-pointing triangle, and users who have arrived at an airport will see one in red pointing downward. Airports where users experienced a layover (with or without a plane change) appear as a blue circle surrounding the triangles.
 
 ## How to create a map
 
@@ -31,9 +31,7 @@ When you receive a notification that your alist has been pulled in, expect to se
 
 ## Viewing and interacting with the map
 
-The user's airport map will appear at https://tmairports.teresco.org/AirportData/air/web/user.html?user=[usernamre]. A list of all users can be found via the link at the top of that page, or at https://tmairports.teresco.org/AirportData/air/web/user.html (without the user parameter).
-
-There is only one option for the map currently (show all airports, or only visited airports). More may be added.
+The user's airport map will appear at https://tmairports.teresco.org/AirportData/air/web/user.html?user=[username]. A list of all users can be found via the link at the top of that page, or at https://tmairports.teresco.org/AirportData/air/web/user.html (without the user parameter).
 
 Clicking on the icon will identify the airport with a popup message. The popup will include a link to that airport's page, which includes a list of all users who have visited that airport.
 
@@ -41,12 +39,35 @@ The map of all airports currently included is located at https://tmairports.tere
 
 ## Known issues
 
-* After a user's .alist is updated, the browser cache must be cleared manually in order to see the updated map.
 * Many airports are missing. So far only airports visited by at least one user have been added.
-* Airport placement is inconsistent. Some icons are centered on runways, some on terminals, and some at other positions on airport property. Many locations were automatically generated using Copilot.
+* Airport placement is inconsistent. Some icons are centered on runways, some on terminals, and some at other positions on airport property. Many locations were automatically generated using Copilot or other AI.
 
 ## Future plans
 
-* Additional basemaps may become available.
 * The map currently shows any airports requested by users. This may become difficult to maintain. A decision will need to be reached regarding which airports should be included. Public airports with scheduled commercial flights are the main scope for the project, but "public", "scheduled", and "commercial" may need to be clarified.
 * Other information (such as city and state) may be added to the data identifying airports.
+
+## Updating your alist with a pull request
+
+Make each update on a separate branch, not on the master branch of your fork. The airport-processing GitHub Actions workflow runs on pushes to a branch named master in a fork as well as in this repository. It can commit generated JSON files to your fork, causing them to appear in your pull request. Merging or syncing changes to a fork’s master can trigger it too.
+
+To update your file on GitHub:
+
+Fork TravelMapping/AirportData if you haven’t already.
+Open air/data/[username].alist on GitHub and edit it. If this is your first submission, create that file instead.
+When committing the changes, choose to create a new branch rather than committing to master.
+Open a pull request from that branch to TravelMapping/AirportData:master. Check the Files changed tab: it should contain only your .alist file.
+
+For experienced Git users, a typical local workflow is:
+
+sh
+# In your clone of your fork, where origin points to your fork:
+git fetch https://github.com/TravelMapping/AirportData.git master
+git switch -c update-my-alist FETCH_HEAD
+# Edit air/data/[username].alist, then:
+git add air/data/[username].alist
+git commit -m "Update my airport list"
+git push -u origin update-my-alist
+Then open a pull request from your fork’s update-my-alist branch to TravelMapping/AirportData:master. Choose a new branch name for each update. You do not need to generate or commit JSON files; processing happens after the pull request is merged.
+
+If a pull request already includes generated files, start a new branch from the latest TravelMapping/AirportData:master, apply only your .alist changes to it, and open a replacement pull request. Check that the replacement contains only your file before closing the original.
