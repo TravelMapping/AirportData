@@ -1,6 +1,6 @@
 # Airport Mapping (updated 2026-12-23)
 
-The current site is found here: https://airport.travelmapping.net/AirportData/air/web/index.html
+TM Airports is found here: https://airport.travelmapping.net/AirportData/air/web/index.html
 
 <img align="left" width="150" src="https://travelmapping.github.io/AirportData/images/slc.jpg"> The current output is simple: symbols at airports worldwide that show a user's visits to that airport. Users who have departed an airport will see a green upward-pointing triangle, and users who have arrived at an airport will see one in red pointing downward. Airports where users experienced a layover (with or without a plane change) appear as a blue circle surrounding the triangles.
 
