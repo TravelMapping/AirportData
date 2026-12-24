@@ -31,7 +31,7 @@ When you receive a notification that your alist has been pulled in, expect to se
 
 ## Viewing and interacting with the map
 
-The user's airport map will appear at https://tmairports.teresco.org/AirportData/air/web/user.html?user=[username]. A list of all users can be found via the link at the top of that page, or at https://tmairports.teresco.org/AirportData/air/web/user.html (without the user parameter).
+The user's airport map will appear at [https://tmairports.teresco.org/AirportData/air/web/user.html?user](https://airport.travelmapping.net/AirportData/air/web/user.html?user=)=[username]. A list of all users can be found via the link at the top of that page, or at https://tmairports.teresco.org/AirportData/air/web/user.html (without the user parameter).
 
 Clicking on the icon will identify the airport with a popup message. The popup will include a link to that airport's page, which includes a list of all users who have visited that airport.
 
