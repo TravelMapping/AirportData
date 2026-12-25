@@ -96,6 +96,23 @@ def get_top_ranks(sorted_items, score_key_fn, max_ranks=3):
         
     return result
 
+def get_recently_added_airports(limit=5):
+    """
+    Read recently added airports from the recently_indexed.json file.
+    This file is maintained by enrich_airports.py.
+    """
+    data_dir = get_data_dir()
+    log_path = data_dir / 'recently_indexed.json'
+    
+    try:
+        if log_path.exists():
+            with open(log_path, 'r', encoding='utf-8') as f:
+                return json.load(f)
+    except Exception as e:
+        print(f"Warning: Could not read recently indexed file: {e}")
+    
+    return []
+
 def load_user_data():
     """Load all user airport data and calculate statistics."""
     data_dir = get_data_dir()
@@ -223,17 +240,10 @@ def generate_homepage_data():
         except:
             pass
             
-    # === STRATEGY: Read the dedicated, non-scrambled discovery history log ===
-    recently_added = []
-    log_path = data_dir / 'recently_indexed.json'
-    
-    if log_path.exists():
-        try:
-            with open(log_path, 'r', encoding='utf-8') as f:
-                recently_added = json.load(f)
-        except Exception as e:
-            print(f"Warning: Could not read rolling discovery log file: {e}")
-    # =========================================================================
+    # === Determine recently added airports from git history ===
+    print("Analyzing git history for recently added airports...")
+    recently_added = get_recently_added_airports(limit=5)
+    # ================================================================
     
     homepage_data = {
         'generated_at': __import__('datetime').datetime.utcnow().isoformat() + 'Z',
@@ -272,7 +282,16 @@ def main():
         
         data_dir = get_data_dir()
         output_file = data_dir / 'homepage_data.json'
-        
+
+        if output_file.exists():
+            with open(output_file, 'r', encoding='utf-8') as f:
+                previous = json.load(f)
+            if {k: v for k, v in previous.items() if k != 'generated_at'} == {
+                k: v for k, v in homepage_data.items() if k != 'generated_at'
+            }:
+                print("Homepage data unchanged.")
+                return 0
+
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(homepage_data, f, indent=2, ensure_ascii=False)
         

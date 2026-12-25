@@ -5,15 +5,20 @@ FFO X
 GTF X
 IND X
 MDT X
+TYR X
 YUL X
 YYZ X
+
 ABQ A D 
 ADQ D  
 AKN A D 
 ANC A D 
 ATL L  
+AUS A D
+BDL A D
 BGI A D 
 BOS A D
+BNA L
 BRW A D 
 CLE L  
 CLT L  
@@ -24,12 +29,14 @@ CXC A D
 DAY A D 
 DEN L
 DFW A D L
+DTW A D
 FAI A D 
 HNL A D 
 IAD L  
 IAH L  
 IDL A D 
 INL A  
+JAC A D
 KOA A D 
 LAS A D 
 LAX L  
@@ -57,7 +64,6 @@ SFO A D
 SJC A D 
 SJU A D 
 SLC L A D
+TPA A D
 YAK A D 
 YQX L
-BNA L
-AUS A D

@@ -1,10 +1,22 @@
 [
   {
-    "code": "BRI",
-    "name": "Bari Karol Wojtyła International Airport"
+    "code": "SVG",
+    "name": "Stavanger Airport, Sola"
   },
   {
-    "code": "LNZ",
-    "name": "Linz-Hörsching Airport"
+    "code": "ALC",
+    "name": "Alicante-Elche Miguel Hernández Airport"
+  },
+  {
+    "code": "CGN",
+    "name": "Cologne Bonn Airport"
+  },
+  {
+    "code": "EXT",
+    "name": "Exeter International Airport"
+  },
+  {
+    "code": "FUE",
+    "name": "Fuerteventura Airport"
   }
 ]

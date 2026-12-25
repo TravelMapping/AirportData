@@ -1,69 +1,75 @@
 {
-  "generated_at": "2026-07-10T01:59:00.371258Z",
+  "generated_at": "2026-12-24T00:06:16.663397Z",
   "stats": {
-    "active_users": 39,
-    "airports_mapped": 563,
-    "total_visits": 3501
+    "active_users": 66,
+    "airports_mapped": 705,
+    "total_visits": 6096
   },
   "top_travelers": [
     {
       "rank": 1,
-      "user": "formulanone",
-      "airports_visited": 199
+      "user": "dharwood",
+      "airports_visited": 208
     },
     {
       "rank": 2,
-      "user": "JayhawkCO",
-      "airports_visited": 180
+      "user": "formulanone",
+      "airports_visited": 201
     },
     {
       "rank": 3,
-      "user": "Jonkle",
-      "airports_visited": 178
+      "user": "JayhawkCO",
+      "airports_visited": 189
     }
   ],
   "most_visited_airports": [
     {
       "rank": 1,
-      "code": "ATL",
-      "name": "Hartsfield–Jackson Atlanta International Airport",
-      "visitor_count": 27
-    },
-    {
-      "rank": 2,
       "code": "DEN",
       "name": "Denver International Airport",
-      "visitor_count": 26
+      "visitor_count": 46
     },
     {
       "rank": 2,
-      "code": "MCO",
-      "name": "Orlando International Airport",
-      "visitor_count": 26
+      "code": "ATL",
+      "name": "Hartsfield–Jackson Atlanta International Airport",
+      "visitor_count": 45
     },
     {
       "rank": 2,
-      "code": "LAX",
-      "name": "Los Angeles International Airport",
-      "visitor_count": 26
+      "code": "ORD",
+      "name": "O'Hare International Airport (Chicago, IL)",
+      "visitor_count": 45
     }
   ],
   "recent_updates": [
-    "<a href=\"/AirportData/air/web/user.html?user=formulanone\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">formulanone</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=allenite\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">allenite</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=aterrypenak\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">aterrypenak</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=mollybollybee\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mollybollybee</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=Hoss6884\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">Hoss6884</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=griffith\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">griffith</a> updated their flight map."
+    "<a href=\"/AirportData/air/web/user.html?user=missbatz\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">missbatz</a> updated their flight map.",
+    "<a href=\"/AirportData/air/web/user.html?user=ntallyn\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ntallyn</a> updated their flight map.",
+    "<a href=\"/AirportData/air/web/user.html?user=mojavenc\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mojavenc</a> updated their flight map.",
+    "<a href=\"/AirportData/air/web/user.html?user=ozarkman417\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ozarkman417</a> joined the site as a new traveler!",
+    "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map.",
+    "<a href=\"/AirportData/air/web/user.html?user=gpw\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">gpw</a> updated their flight map."
   ],
   "recently_added_airports": [
     {
-      "code": "BRI",
-      "name": "Bari Karol Wojtyła International Airport"
+      "code": "SVG",
+      "name": "Stavanger Airport, Sola"
     },
     {
-      "code": "LNZ",
-      "name": "Linz-Hörsching Airport"
+      "code": "ALC",
+      "name": "Alicante-Elche Miguel Hernández Airport"
+    },
+    {
+      "code": "CGN",
+      "name": "Cologne Bonn Airport"
+    },
+    {
+      "code": "EXT",
+      "name": "Exeter International Airport"
+    },
+    {
+      "code": "FUE",
+      "name": "Fuerteventura Airport"
     }
   ]
 }

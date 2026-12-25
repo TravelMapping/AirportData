@@ -26,7 +26,7 @@ const countryMap = {
   KAZ: "Kazakhstan", KEN: "Kenya", KIR: "Kiribati", KWT: "Kuwait",
   KGZ: "Kyrgyzstan", LAO: "Laos", LVA: "Latvia", LBN: "Lebanon",
   LSO: "Lesotho", LBR: "Liberia", LBY: "Libya", LIE: "Liechtenstein",
-  LTU: "Lithuania", LUX: "School", MDG: "Madagascar", MWI: "Malawi",
+  LTU: "Lithuania", LUX: "Luxembourg", MDG: "Madagascar", MWI: "Malawi",
   MYS: "Malaysia", MDV: "Maldives", MLI: "Mali", MLT: "Malta",
   MRT: "Mauritania", MUS: "Mauritius", MEX: "Mexico", MDA: "Moldova",
   MCO: "Monaco", MNG: "Mongolia", MNE: "Montenegro", MAR: "Morocco",
@@ -68,11 +68,16 @@ let airportsWithXOnlyCount = {};
 let airportsWithXOnlySet = new Set();
 let map;
 let selectedMarker;
+let airportMarkerLayer;
+const airportMarkers = new Map();
+let visibleAirportCodes = new Set();
 
 function initMap() {
   const southWest = L.latLng(-90, -180);
   const northEast = L.latLng(90, 180);
   const worldBounds = L.latLngBounds(southWest, northEast);
+
+  const ENABLE_CARTODB = false; // set to true once a CartoDB API key is arranged
 
   const openStreetMap = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution: '&copy; OpenStreetMap contributors',
@@ -84,28 +89,67 @@ function initMap() {
     maxZoom: 20
   });
 
-  const esriGrayCanvas = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+  // Esri Light Gray base + labels
+  const esriGrayBase = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
     attribution: '&copy; Esri, HERE, Garmin, NGA, USGS',
     maxZoom: 16
   });
 
-  const savedBasemap = localStorage.getItem("preferred_basemap") || "Light Gray (CartoDB)";
-  let initialLayer = cartoDbPositron;
+  const esriGrayLabels = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
+    attribution: '',
+    maxZoom: 16
+  });
+
+  const esriGrayCanvas = L.layerGroup([esriGrayBase, esriGrayLabels]);
+
+  // Esri Minimal Canvas (light gray, no labels), same as the original layer
+  const esriMinimalCanvas = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+    attribution: '&copy; Esri, HERE, Garmin, NGA, USGS',
+    maxZoom: 16
+  });
+
+  // Esri Topographic
+  const esriTopographic = L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",
+    {
+      attribution: '&copy; Esri, HERE, Garmin, Intermap, increment P Corp., GEBCO, USGS, FAO, NPS, NRCAN, GeoBase, Kadaster NL, Ordnance Survey, Esri Japan, METI, Esri China (Hong Kong), OpenStreetMap contributors, and the GIS User Community',
+      maxZoom: 16
+    }
+  );
+
+  // Default to Esri Light Gray + labels
+  let savedBasemap = localStorage.getItem("preferred_basemap") || "Light Gray + Labels (Esri)";
+
+  // If CartoDB is disabled, send anyone who saved it to a working layer
+  if (savedBasemap === "Light Gray (CartoDB)" && !ENABLE_CARTODB) {
+    savedBasemap = "Light Gray + Labels (Esri)";
+  }
+
+  // Initial layer selection
+  let initialLayer = esriGrayCanvas;
+  if (savedBasemap === "Minimal Canvas (Esri)") initialLayer = esriMinimalCanvas;
+  if (savedBasemap === "Topographic (Esri)") initialLayer = esriTopographic;
   if (savedBasemap === "Standard Map (OSM)") initialLayer = openStreetMap;
-  if (savedBasemap === "Minimal Canvas (Esri)") initialLayer = esriGrayCanvas;
+  if (savedBasemap === "Light Gray (CartoDB)") initialLayer = cartoDbPositron;
 
   map = L.map('map', {
     maxBounds: worldBounds,
     maxBoundsViscosity: 1.0,
+    maxZoom: 16,
     minZoom: 2,
     layers: [initialLayer]
   }).setView([20, 0], 2);
 
   const baseMaps = {
-    "Light Gray (CartoDB)": cartoDbPositron,
-    "Minimal Canvas (Esri)": esriGrayCanvas,
+    "Light Gray + Labels (Esri)": esriGrayCanvas,
+    "Minimal Canvas (Esri)": esriMinimalCanvas,
+    "Topographic (Esri)": esriTopographic,
     "Standard Map (OSM)": openStreetMap
   };
+
+  if (ENABLE_CARTODB) {
+    baseMaps["Light Gray (CartoDB)"] = cartoDbPositron;
+  }
 
   L.control.layers(baseMaps, null, { position: 'topright' }).addTo(map);
 
@@ -120,6 +164,8 @@ function initMap() {
     fillOpacity: 1,
     weight: 3
   });
+  
+  airportMarkerLayer = L.layerGroup().addTo(map);
 }
 
 function pulseMarker(marker) {
@@ -141,7 +187,10 @@ function pulseMarker(marker) {
 function highlightSelectedMarker(code) {
   const airport = airports[code];
   if (!airport) return;
-
+  if (!visibleAirportCodes.has(code)) {
+    if (map.hasLayer(selectedMarker)) map.removeLayer(selectedMarker);
+    return;
+  }
   const flyingCount = airportVisitCounts[code] || 0;
   const maxVisits = Math.max(...Object.values(airportVisitCounts), 1);
   const color = getMarkerColor(code, flyingCount, maxVisits);
@@ -168,7 +217,6 @@ function updateHeaderAndNav() {
   const params = new URLSearchParams(window.location.search);
   const airportParam = params.get('airport');
   
-  const homeLink = document.getElementById('homeLink');
   const navSeparator = document.getElementById('nav-separator');
   const backToSummary = document.getElementById('backToSummary');
   const siteSubtitle = document.getElementById('siteSubtitle');
@@ -385,15 +433,18 @@ function placeAllMarkers() {
       fillOpacity: 0.85,
       weight: 1
     })
-    .addTo(map)
     .bindPopup(popupText);
 
     marker.on('click', () => {
       document.getElementById('airportSelect').value = a.code;
       handleAirportSelect(a.code);
     });
+
+    airportMarkers.set(a.code, marker);
   }
 
+  updateMapFilter();
+  
   map.on('popupopen', () => {
     const link = document.querySelector('.popup-loc-link');
     if (link) {
@@ -406,6 +457,41 @@ function placeAllMarkers() {
       });
     }
   });
+}
+
+function updateMapFilter() {
+  const filter = document.querySelector('input[name="mapFilter"]:checked').value;
+  const codes = [...airportMarkers.keys()];
+
+  if (filter === 'top10') {
+    visibleAirportCodes = new Set(
+      codes
+        .filter(code => (airportVisitCounts[code] || 0) > 0)
+        .sort((a, b) =>
+          airportVisitCounts[b] - airportVisitCounts[a] || a.localeCompare(b)
+        )
+        .slice(0, 10)
+    );
+  } else if (filter === 'one') {
+    visibleAirportCodes = new Set(
+      codes.filter(code => airportVisitCounts[code] === 1)
+    );
+  } else {
+    visibleAirportCodes = new Set(codes);
+  }
+
+  airportMarkerLayer.clearLayers();
+  for (const [code, marker] of airportMarkers) {
+    if (visibleAirportCodes.has(code)) airportMarkerLayer.addLayer(marker);
+  }
+
+  const selectedCode = new URLSearchParams(window.location.search)
+    .get('airport')?.toUpperCase();
+  if (selectedCode && airports[selectedCode] && visibleAirportCodes.has(selectedCode)) {
+    highlightSelectedMarker(selectedCode);
+  } else if (map.hasLayer(selectedMarker)) {
+    map.removeLayer(selectedMarker);
+  }
 }
 
 function parseAlist(lines, selectedCode) {
@@ -620,5 +706,8 @@ document.getElementById('airportSelect').addEventListener('change', (e) => {
 
 // Setup execution
 initMap();
+document.querySelectorAll('input[name="mapFilter"]').forEach(radio => {
+  radio.addEventListener('change', updateMapFilter);
+});
 fetchAirports();
 enableTableSorting();

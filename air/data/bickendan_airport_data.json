@@ -1,7 +1,7 @@
 [
   {
     "code": "AUA",
-    "name": "Queen Beatrix International Airport",
+    "name": "Queen Beatrix International Airport (Oranjestad)",
     "lat": 12.5014,
     "lon": -70.0153,
     "country": "ABW",
@@ -9,10 +9,26 @@
   },
   {
     "code": "AXA",
-    "name": "Clayton J. Lloyd International Airport",
+    "name": "Clayton J. Lloyd International Airport (The Valley)",
     "lat": 18.2048,
     "lon": -63.0536,
     "country": "AIA",
+    "visits": []
+  },
+  {
+    "code": "TIA",
+    "name": "Tirana International Airport Mother Teresa",
+    "lat": 41.4147,
+    "lon": 19.7206,
+    "country": "ALB",
+    "visits": []
+  },
+  {
+    "code": "AUH",
+    "name": "Zayed International Airport (Abu Dhabi)",
+    "lat": 24.440966,
+    "lon": 54.649237,
+    "country": "ARE",
     "visits": []
   },
   {
@@ -24,11 +40,59 @@
     "visits": []
   },
   {
+    "code": "AEP",
+    "name": "Aeroparque Jorge Newbery (Buenos Aires)",
+    "lat": -34.559419,
+    "lon": -58.415536,
+    "country": "ARG",
+    "visits": []
+  },
+  {
+    "code": "EZE",
+    "name": "Ezeiza International Airport - Ministro Pistarini",
+    "lat": -34.8222,
+    "lon": -58.5358,
+    "country": "ARG",
+    "visits": []
+  },
+  {
+    "code": "IGR",
+    "name": "Cataratas Del Iguaz\u00fa International Airport (Puerto Iguaz\u00fa)",
+    "lat": -25.737301,
+    "lon": -54.4734,
+    "country": "ARG",
+    "visits": []
+  },
+  {
+    "code": "SLA",
+    "name": "Mart\u00edn Miguel de G\u00fcemes International Airport (Salta)",
+    "lat": -24.856001,
+    "lon": -65.486198,
+    "country": "ARG",
+    "visits": []
+  },
+  {
     "code": "EVN",
     "name": "Zvartnots International Airport",
     "lat": 40.1473007202,
     "lon": 44.3959007263,
     "country": "ARM",
+    "visits": []
+  },
+  {
+    "code": "PPG",
+    "name": "Pago Pago International Airport",
+    "lat": -14.331,
+    "lon": -170.710007,
+    "country": "ASM",
+    "visits": []
+  },
+  {
+    "code": "ADL",
+    "name": "Adelaide International Airport",
+    "lat": -34.947512,
+    "lon": 138.533393,
+    "country": "AUS",
     "visits": []
   },
   {
@@ -80,18 +144,26 @@
     "visits": []
   },
   {
-    "code": "PER",
-    "name": "Perth Airport",
-    "lat": -31.9403,
-    "lon": 115.9672,
+    "code": "MBW",
+    "name": "Melbourne Moorabbin Airport",
+    "lat": -37.977765,
+    "lon": 145.099799,
     "country": "AUS",
     "visits": []
   },
   {
-    "code": "RTS",
-    "name": "Rottnest Island Airport",
-    "lat": -32.006699,
-    "lon": 115.540001,
+    "code": "MEL",
+    "name": "Melbourne Airport",
+    "lat": -37.670732,
+    "lon": 144.837898,
+    "country": "AUS",
+    "visits": []
+  },
+  {
+    "code": "PER",
+    "name": "Perth Airport",
+    "lat": -31.9403,
+    "lon": 115.9672,
     "country": "AUS",
     "visits": []
   },
@@ -129,7 +201,7 @@
   },
   {
     "code": "GYD",
-    "name": "Heydar Aliyev International Airport",
+    "name": "Heydar Aliyev International Airport (Baku)",
     "lat": 40.467498779296875,
     "lon": 50.04669952392578,
     "country": "AZE",
@@ -148,7 +220,7 @@
   },
   {
     "code": "DAC",
-    "name": "Hazrat Shahjalal International Airport",
+    "name": "Hazrat Shahjalal International Airport (Dhaka)",
     "lat": 23.843347,
     "lon": 90.397783,
     "country": "BGD",
@@ -172,7 +244,7 @@
   },
   {
     "code": "MHH",
-    "name": "Leonard M. Thompson International Airport",
+    "name": "Leonard M. Thompson International Airport (Marsh Harbour)",
     "lat": 26.5114,
     "lon": -77.0836,
     "country": "BHS",
@@ -180,7 +252,7 @@
   },
   {
     "code": "NAS",
-    "name": "Lynden Pindling International Airport",
+    "name": "Lynden Pindling International Airport (Nassau)",
     "lat": 25.0389,
     "lon": -77.4662,
     "country": "BHS",
@@ -195,8 +267,16 @@
     "visits": []
   },
   {
+    "code": "SJJ",
+    "name": "Sarajevo International Airport",
+    "lat": 43.8246,
+    "lon": 18.331499,
+    "country": "BIH",
+    "visits": []
+  },
+  {
     "code": "SBH",
-    "name": "Gustaf III Airport",
+    "name": "Gustaf III Airport (Gustavia)",
     "lat": 17.9044,
     "lon": -62.8439,
     "country": "BLM",
@@ -204,15 +284,23 @@
   },
   {
     "code": "BZE",
-    "name": "Philip S. W. Goldson International Airport",
+    "name": "Philip S. W. Goldson International Airport (Belize City)",
     "lat": 17.539951,
     "lon": -88.303556,
     "country": "BLZ",
     "visits": []
   },
   {
+    "code": "CUK",
+    "name": "Caye Caulker Airport",
+    "lat": 17.735015,
+    "lon": -88.032862,
+    "country": "BLZ",
+    "visits": []
+  },
+  {
     "code": "SPR",
-    "name": "John Greif II Airport",
+    "name": "John Greif II Airport (San Pedro)",
     "lat": 17.9139,
     "lon": -87.9711,
     "country": "BLZ",
@@ -220,7 +308,7 @@
   },
   {
     "code": "BDA",
-    "name": "L.F. Wade International Airport",
+    "name": "L.F. Wade International Airport (Hamilton)",
     "lat": 32.36417,
     "lon": -64.67861,
     "country": "BMU",
@@ -228,7 +316,7 @@
   },
   {
     "code": "CBB",
-    "name": "Jorge Wilsterman International Airport",
+    "name": "Jorge Wilsterman International Airport (Cochabamba)",
     "lat": -17.421100616455078,
     "lon": -66.1771011352539,
     "country": "BOL",
@@ -259,6 +347,46 @@
     "visits": []
   },
   {
+    "code": "CGH",
+    "name": "Congonhas\u2013Deputado Freitas Nobre Airport (S\u00e3o Paulo)",
+    "lat": -23.627657,
+    "lon": -46.654601,
+    "country": "BRA",
+    "visits": []
+  },
+  {
+    "code": "GIG",
+    "name": "Rio de Janeiro Gale\u00e3o \u2013 Tom Jobim International Airport",
+    "lat": -22.809999,
+    "lon": -43.250557,
+    "country": "BRA",
+    "visits": []
+  },
+  {
+    "code": "GRU",
+    "name": "S\u00e3o Paulo/Guarulhos\u2013Governor Andr\u00e9 Franco Montoro International Airport",
+    "lat": -23.431274,
+    "lon": -46.469954,
+    "country": "BRA",
+    "visits": []
+  },
+  {
+    "code": "IGU",
+    "name": "Cataratas International Airport (Foz do Igua\u00e7u)",
+    "lat": -25.594167,
+    "lon": -54.489444,
+    "country": "BRA",
+    "visits": []
+  },
+  {
+    "code": "SDU",
+    "name": "Santos Dumont Airport (Rio de Janeiro)",
+    "lat": -22.910397,
+    "lon": -43.16282,
+    "country": "BRA",
+    "visits": []
+  },
+  {
     "code": "SET",
     "name": "Santa Magalh\u00e3es Airport",
     "lat": -8.061433,
@@ -268,7 +396,7 @@
   },
   {
     "code": "BGI",
-    "name": "Grantley Adams International Airport",
+    "name": "Grantley Adams International Airport (Bridgetown)",
     "lat": 13.0744,
     "lon": -59.4922,
     "country": "BRB",
@@ -291,6 +419,14 @@
     "visits": []
   },
   {
+    "code": "YBL",
+    "name": "Campbell River Airport",
+    "lat": 49.950802,
+    "lon": -125.271004,
+    "country": "CAN",
+    "visits": []
+  },
+  {
     "code": "YCB",
     "name": "Cambridge Bay Airport",
     "lat": 69.1081,
@@ -299,10 +435,26 @@
     "visits": []
   },
   {
+    "code": "YCD",
+    "name": "Nanaimo Airport",
+    "lat": 49.05497,
+    "lon": -123.869863,
+    "country": "CAN",
+    "visits": []
+  },
+  {
     "code": "YCO",
     "name": "Kugluktuk Airport",
     "lat": 67.8167,
     "lon": -115.1439,
+    "country": "CAN",
+    "visits": []
+  },
+  {
+    "code": "YDF",
+    "name": "Deer Lake Airport",
+    "lat": 49.208159,
+    "lon": -57.396147,
     "country": "CAN",
     "visits": []
   },
@@ -395,18 +547,34 @@
     "visits": []
   },
   {
-    "code": "YOW",
-    "name": "Ottawa Macdonald-Cartier International Airport",
-    "lat": 45.322498,
-    "lon": -75.669197,
-    "country": "CAN",
-    "visits": []
-  },
-  {
     "code": "YQB",
     "name": "Qu\u00e9bec City Jean Lesage International Airport",
     "lat": 46.7911,
     "lon": -71.3933,
+    "country": "CAN",
+    "visits": []
+  },
+  {
+    "code": "YQM",
+    "name": "Greater Moncton Rom\u00e9o LeBlanc International Airport",
+    "lat": 46.113189,
+    "lon": -64.67719,
+    "country": "CAN",
+    "visits": []
+  },
+  {
+    "code": "YQQ",
+    "name": "Comox Valley International Airport / CFB Comox",
+    "lat": 49.7108,
+    "lon": -124.887001,
+    "country": "CAN",
+    "visits": []
+  },
+  {
+    "code": "YQR",
+    "name": "Regina International Airport",
+    "lat": 50.431938,
+    "lon": -104.660906,
     "country": "CAN",
     "visits": []
   },
@@ -483,6 +651,22 @@
     "visits": []
   },
   {
+    "code": "YWG",
+    "name": "Winnipeg / James Armstrong Richardson International Airport",
+    "lat": 49.909999847399995,
+    "lon": -97.2398986816,
+    "country": "CAN",
+    "visits": []
+  },
+  {
+    "code": "YXE",
+    "name": "Saskatoon John G. Diefenbaker International Airport",
+    "lat": 52.170723,
+    "lon": -106.700793,
+    "country": "CAN",
+    "visits": []
+  },
+  {
     "code": "YXY",
     "name": "Erik Nielsen Whitehorse International Airport",
     "lat": 60.7094,
@@ -503,6 +687,14 @@
     "name": "Charlottetown Airport",
     "lat": 46.2892,
     "lon": -63.121,
+    "country": "CAN",
+    "visits": []
+  },
+  {
+    "code": "YYQ",
+    "name": "Churchill Airport",
+    "lat": 58.739200592041016,
+    "lon": -94.06500244140625,
     "country": "CAN",
     "visits": []
   },
@@ -579,10 +771,34 @@
     "visits": []
   },
   {
+    "code": "BHY",
+    "name": "Beihai Fucheng Airport",
+    "lat": 21.538659,
+    "lon": 109.293683,
+    "country": "CHN",
+    "visits": []
+  },
+  {
     "code": "CAN",
     "name": "Guangzhou Baiyun International Airport",
     "lat": 23.392401,
     "lon": 113.299004,
+    "country": "CHN",
+    "visits": []
+  },
+  {
+    "code": "CSX",
+    "name": "Changsha Huanghua International Airport",
+    "lat": 28.189199,
+    "lon": 113.220001,
+    "country": "CHN",
+    "visits": []
+  },
+  {
+    "code": "CTU",
+    "name": "Chengdu Shuangliu International Airport",
+    "lat": 30.558257,
+    "lon": 103.945966,
     "country": "CHN",
     "visits": []
   },
@@ -652,15 +868,23 @@
   },
   {
     "code": "BOG",
-    "name": "El Dorado International Airport",
+    "name": "El Dorado International Airport (Bogot\u00e1)",
     "lat": 4.70159,
     "lon": -74.1469,
     "country": "COL",
     "visits": []
   },
   {
+    "code": "PVA",
+    "name": "El Embrujo Airport",
+    "lat": 13.357461,
+    "lon": -81.357977,
+    "country": "COL",
+    "visits": []
+  },
+  {
     "code": "LIR",
-    "name": "Daniel Oduber Quir\u00f3s International Airport",
+    "name": "Daniel Oduber Quir\u00f3s International Airport (Liberia)",
     "lat": 10.5933,
     "lon": -85.5444,
     "country": "CRI",
@@ -668,15 +892,23 @@
   },
   {
     "code": "SJO",
-    "name": "Juan Santamar\u00eda International Airport",
+    "name": "Juan Santamar\u00eda International Airport (San Jos\u00e9)",
     "lat": 9.9939,
     "lon": -84.2089,
     "country": "CRI",
     "visits": []
   },
   {
+    "code": "SYQ",
+    "name": "Tob\u00edas Bola\u00f1os International Airport (San Jos\u00e9)",
+    "lat": 9.95705,
+    "lon": -84.139801,
+    "country": "CRI",
+    "visits": []
+  },
+  {
     "code": "HAV",
-    "name": "Jos\u00e9 Mart\u00ed International Airport",
+    "name": "Jos\u00e9 Mart\u00ed International Airport (Havana)",
     "lat": 22.989200592041016,
     "lon": -82.40910339355469,
     "country": "CUB",
@@ -688,6 +920,14 @@
     "lat": 12.1889,
     "lon": -68.9598,
     "country": "CUW",
+    "visits": []
+  },
+  {
+    "code": "GCM",
+    "name": "Owen Roberts International Airport (George Town)",
+    "lat": 19.292801,
+    "lon": -81.357697,
+    "country": "CYM",
     "visits": []
   },
   {
@@ -717,10 +957,34 @@
     ]
   },
   {
+    "code": "BER",
+    "name": "Berlin Brandenburg Airport",
+    "lat": 52.361738,
+    "lon": 13.502341,
+    "country": "DEU",
+    "visits": []
+  },
+  {
+    "code": "CGN",
+    "name": "Cologne Bonn Airport",
+    "lat": 50.865898,
+    "lon": 7.14274,
+    "country": "DEU",
+    "visits": []
+  },
+  {
     "code": "DUS",
     "name": "D\u00fcsseldorf Airport",
     "lat": 51.2894,
     "lon": 6.7667,
+    "country": "DEU",
+    "visits": []
+  },
+  {
+    "code": "FDH",
+    "name": "Bodensee Airport Friedrichshafen",
+    "lat": 47.671299,
+    "lon": 9.51149,
     "country": "DEU",
     "visits": []
   },
@@ -751,6 +1015,14 @@
     "visits": []
   },
   {
+    "code": "STR",
+    "name": "Stuttgart Airport",
+    "lat": 48.689899,
+    "lon": 9.22196,
+    "country": "DEU",
+    "visits": []
+  },
+  {
     "code": "TXL",
     "name": "Berlin Tegel Airport",
     "lat": 52.5597,
@@ -764,6 +1036,14 @@
     "lat": 11.5463,
     "lon": 43.1592,
     "country": "DJI",
+    "visits": []
+  },
+  {
+    "code": "BLL",
+    "name": "Billund Airport",
+    "lat": 55.740335,
+    "lon": 9.157019,
+    "country": "DNK",
     "visits": []
   },
   {
@@ -784,7 +1064,7 @@
   },
   {
     "code": "SDQ",
-    "name": "Las Am\u00e9ricas International Airport",
+    "name": "Las Am\u00e9ricas International Airport (Santo Domingo)",
     "lat": 18.42970085144,
     "lon": -69.668899536133,
     "country": "DOM",
@@ -812,6 +1092,14 @@
     "lat": -0.1133,
     "lon": -78.3586,
     "country": "ECU",
+    "visits": []
+  },
+  {
+    "code": "ASW",
+    "name": "Aswan International Airport",
+    "lat": 23.961075,
+    "lon": 32.820382,
+    "country": "EGY",
     "visits": []
   },
   {
@@ -847,6 +1135,14 @@
     "visits": []
   },
   {
+    "code": "ALC",
+    "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport",
+    "lat": 38.2822,
+    "lon": -0.558156,
+    "country": "ESP",
+    "visits": []
+  },
+  {
     "code": "BCN",
     "name": "Barcelona\u2013El Prat Airport",
     "lat": 41.2974,
@@ -855,10 +1151,26 @@
     "visits": []
   },
   {
+    "code": "FUE",
+    "name": "Fuerteventura Airport",
+    "lat": 28.4527,
+    "lon": -13.8638,
+    "country": "ESP",
+    "visits": []
+  },
+  {
     "code": "GRO",
     "name": "Girona\u2013Costa Brava Airport",
     "lat": 41.900833,
     "lon": 2.760556,
+    "country": "ESP",
+    "visits": []
+  },
+  {
+    "code": "IBZ",
+    "name": "Ibiza Airport",
+    "lat": 38.872898,
+    "lon": 1.37312,
     "country": "ESP",
     "visits": []
   },
@@ -887,10 +1199,26 @@
     "visits": []
   },
   {
+    "code": "PMI",
+    "name": "Palma de Mallorca Airport",
+    "lat": 39.551701,
+    "lon": 2.73881,
+    "country": "ESP",
+    "visits": []
+  },
+  {
     "code": "TFS",
     "name": "Tenerife South Airport",
     "lat": 28.0445,
     "lon": -16.5725,
+    "country": "ESP",
+    "visits": []
+  },
+  {
+    "code": "VLC",
+    "name": "Valencia Airport",
+    "lat": 39.489162,
+    "lon": -0.480961,
     "country": "ESP",
     "visits": []
   },
@@ -936,13 +1264,21 @@
   },
   {
     "code": "CDG",
-    "name": "Charles de Gaulle Airport",
+    "name": "Charles de Gaulle Airport (Paris)",
     "lat": 49.0097,
     "lon": 2.5479,
     "country": "FRA",
     "visits": [
       "L"
     ]
+  },
+  {
+    "code": "LBG",
+    "name": "Paris-Le Bourget International Airport",
+    "lat": 48.962276,
+    "lon": 2.436539,
+    "country": "FRA",
+    "visits": []
   },
   {
     "code": "MRS",
@@ -1025,10 +1361,34 @@
     "visits": []
   },
   {
+    "code": "BRS",
+    "name": "Bristol Airport",
+    "lat": 51.382326,
+    "lon": -2.716453,
+    "country": "GBR",
+    "visits": []
+  },
+  {
     "code": "EDI",
     "name": "Edinburgh Airport",
     "lat": 55.9485,
     "lon": -3.3634,
+    "country": "GBR",
+    "visits": []
+  },
+  {
+    "code": "EMA",
+    "name": "East Midlands Airport",
+    "lat": 52.8311,
+    "lon": -1.32806,
+    "country": "GBR",
+    "visits": []
+  },
+  {
+    "code": "EXT",
+    "name": "Exeter International Airport",
+    "lat": 50.734261,
+    "lon": -3.413984,
     "country": "GBR",
     "visits": []
   },
@@ -1045,6 +1405,14 @@
     "name": "Kirkwall Airport",
     "lat": 58.9581,
     "lon": -2.9006,
+    "country": "GBR",
+    "visits": []
+  },
+  {
+    "code": "LBA",
+    "name": "Leeds Bradford Airport",
+    "lat": 53.865898,
+    "lon": -1.66057,
     "country": "GBR",
     "visits": []
   },
@@ -1077,6 +1445,14 @@
     ]
   },
   {
+    "code": "LMO",
+    "name": "RAF Lossiemouth",
+    "lat": 57.7052,
+    "lon": -3.33917,
+    "country": "GBR",
+    "visits": []
+  },
+  {
     "code": "LTN",
     "name": "London Luton Airport",
     "lat": 51.874722,
@@ -1089,6 +1465,14 @@
     "name": "Manchester Airport",
     "lat": 53.3554,
     "lon": -2.2775,
+    "country": "GBR",
+    "visits": []
+  },
+  {
+    "code": "SOU",
+    "name": "Southampton Airport",
+    "lat": 50.950298,
+    "lon": -1.3568,
     "country": "GBR",
     "visits": []
   },
@@ -1109,6 +1493,22 @@
     "visits": []
   },
   {
+    "code": "GCI",
+    "name": "Guernsey Airport",
+    "lat": 49.435001,
+    "lon": -2.60197,
+    "country": "GGY",
+    "visits": []
+  },
+  {
+    "code": "ACC",
+    "name": "Kotoka International Airport",
+    "lat": 5.605189800262451,
+    "lon": -0.16678600013256073,
+    "country": "GHA",
+    "visits": []
+  },
+  {
     "code": "PTP",
     "name": "Pointe-\u00e0-Pitre International Airport",
     "lat": 16.2645,
@@ -1125,6 +1525,22 @@
     "visits": []
   },
   {
+    "code": "CHQ",
+    "name": "Chania International Airport",
+    "lat": 35.531207,
+    "lon": 24.150673,
+    "country": "GRC",
+    "visits": []
+  },
+  {
+    "code": "ZTH",
+    "name": "Zakynthos International Airport \"Dionysios Solomos\"",
+    "lat": 37.7509,
+    "lon": 20.8843,
+    "country": "GRC",
+    "visits": []
+  },
+  {
     "code": "GUA",
     "name": "La Aurora International Airport",
     "lat": 14.5817,
@@ -1134,7 +1550,7 @@
   },
   {
     "code": "LCE",
-    "name": "Goloson International Airport",
+    "name": "Goloson International Airport (La Ceiba)",
     "lat": 15.7425,
     "lon": -86.852997,
     "country": "HND",
@@ -1142,7 +1558,7 @@
   },
   {
     "code": "RTB",
-    "name": "Juan Manuel G\u00e1lvez International Airport",
+    "name": "Juan Manuel G\u00e1lvez International Airport (Roat\u00e1n)",
     "lat": 16.316799,
     "lon": -86.523003,
     "country": "HND",
@@ -1150,10 +1566,18 @@
   },
   {
     "code": "TGU",
-    "name": "Toncont\u00edn International Airport",
+    "name": "Toncont\u00edn International Airport (Tegucigalpa)",
     "lat": 14.0609,
     "lon": -87.217201,
     "country": "HND",
+    "visits": []
+  },
+  {
+    "code": "DBV",
+    "name": "Dubrovnik Ru\u0111er Bo\u0161kovi\u0107 Airport",
+    "lat": 42.562247,
+    "lon": 18.265543,
+    "country": "HRV",
     "visits": []
   },
   {
@@ -1166,7 +1590,7 @@
   },
   {
     "code": "PAP",
-    "name": "Toussaint Louverture International Airport",
+    "name": "Toussaint Louverture International Airport (Port-au-Prince)",
     "lat": 18.5796,
     "lon": -72.292,
     "country": "HTI",
@@ -1232,7 +1656,7 @@
   },
   {
     "code": "BLR",
-    "name": "Kempegowda International Airport",
+    "name": "Kempegowda International Airport (Bengaluru)",
     "lat": 13.19938,
     "lon": 77.71014,
     "country": "IND",
@@ -1243,8 +1667,24 @@
     ]
   },
   {
+    "code": "BOM",
+    "name": "Chhatrapati Shivaji Maharaj International Airport",
+    "lat": 19.088699,
+    "lon": 72.867897,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "BPM",
+    "name": "Begumpet Airport",
+    "lat": 17.4531,
+    "lon": 78.467598,
+    "country": "IND",
+    "visits": []
+  },
+  {
     "code": "CCU",
-    "name": "Netaji Subhas Chandra Bose International Airport",
+    "name": "Netaji Subhas Chandra Bose International Airport (Kolkata)",
     "lat": 22.6528,
     "lon": 88.4413,
     "country": "IND",
@@ -1254,8 +1694,16 @@
     ]
   },
   {
+    "code": "COK",
+    "name": "Cochin International Airport",
+    "lat": 10.151047,
+    "lon": 76.400838,
+    "country": "IND",
+    "visits": []
+  },
+  {
     "code": "DEL",
-    "name": "Indira Gandhi International Airport",
+    "name": "Indira Gandhi International Airport (Delhi)",
     "lat": 28.55616,
     "lon": 77.10028,
     "country": "IND",
@@ -1267,7 +1715,7 @@
   },
   {
     "code": "HYD",
-    "name": "Rajiv Gandhi International Airport",
+    "name": "Rajiv Gandhi International Airport (Hyderabad)",
     "lat": 17.2373,
     "lon": 78.4235,
     "country": "IND",
@@ -1293,6 +1741,38 @@
     "visits": []
   },
   {
+    "code": "MAA",
+    "name": "Chennai International Airport",
+    "lat": 12.990005,
+    "lon": 80.169296,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "SAG",
+    "name": "Shirdi International Airport",
+    "lat": 19.689211,
+    "lon": 74.373655,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "TRV",
+    "name": "Thiruvananthapuram International Airport",
+    "lat": 8.481889,
+    "lon": 76.920029,
+    "country": "IND",
+    "visits": []
+  },
+  {
+    "code": "VTZ",
+    "name": "Alluri Sitarama Raju International Airport (Vizag)",
+    "lat": 17.971512,
+    "lon": 83.503617,
+    "country": "IND",
+    "visits": []
+  },
+  {
     "code": "DUB",
     "name": "Dublin Airport",
     "lat": 53.421389,
@@ -1309,11 +1789,35 @@
     "visits": []
   },
   {
+    "code": "EGS",
+    "name": "Egilssta\u00f0ir Airport",
+    "lat": 65.2833023071289,
+    "lon": -14.401399612426758,
+    "country": "ISL",
+    "visits": []
+  },
+  {
     "code": "KEF",
     "name": "Keflav\u00edk International Airport",
     "lat": 63.985,
     "lon": -22.6056,
     "country": "ISL",
+    "visits": []
+  },
+  {
+    "code": "RKV",
+    "name": "Reykjav\u00edk Domestic Airport",
+    "lat": 64.128732,
+    "lon": -21.93759,
+    "country": "ISL",
+    "visits": []
+  },
+  {
+    "code": "TLV",
+    "name": "Ben Gurion International Airport (Tel Aviv)",
+    "lat": 32.011398,
+    "lon": 34.8867,
+    "country": "ISR",
     "visits": []
   },
   {
@@ -1353,6 +1857,14 @@
     "name": "Rome Ciampino Airport",
     "lat": 41.7994,
     "lon": 12.5979,
+    "country": "ITA",
+    "visits": []
+  },
+  {
+    "code": "CTA",
+    "name": "Catania-Fontanarossa Airport",
+    "lat": 37.466801,
+    "lon": 15.0664,
     "country": "ITA",
     "visits": []
   },
@@ -1397,10 +1909,26 @@
     "visits": []
   },
   {
+    "code": "OLB",
+    "name": "Olbia Costa Smeralda Airport",
+    "lat": 40.898953,
+    "lon": 9.518457,
+    "country": "ITA",
+    "visits": []
+  },
+  {
     "code": "PSA",
     "name": "Pisa International Airport",
     "lat": 43.68389,
     "lon": 10.39278,
+    "country": "ITA",
+    "visits": []
+  },
+  {
+    "code": "TRN",
+    "name": "Turin Airport",
+    "lat": 45.200802,
+    "lon": 7.64963,
     "country": "ITA",
     "visits": []
   },
@@ -1421,6 +1949,14 @@
     "visits": []
   },
   {
+    "code": "VCE",
+    "name": "Venice Marco Polo Airport",
+    "lat": 45.505299,
+    "lon": 12.3519,
+    "country": "ITA",
+    "visits": []
+  },
+  {
     "code": "KIN",
     "name": "Norman Manley International Airport",
     "lat": 17.9356,
@@ -1434,6 +1970,22 @@
     "lat": 18.5036,
     "lon": -77.9133,
     "country": "JAM",
+    "visits": []
+  },
+  {
+    "code": "JER",
+    "name": "Jersey Airport",
+    "lat": 49.207901,
+    "lon": -2.19551,
+    "country": "JEY",
+    "visits": []
+  },
+  {
+    "code": "AMM",
+    "name": "Queen Alia International Airport",
+    "lat": 31.7226009369,
+    "lon": 35.9931983948,
+    "country": "JOR",
     "visits": []
   },
   {
@@ -1485,6 +2037,22 @@
     "visits": []
   },
   {
+    "code": "KOJ",
+    "name": "Kagoshima Airport",
+    "lat": 31.8034,
+    "lon": 130.718994,
+    "country": "JPN",
+    "visits": []
+  },
+  {
+    "code": "MYJ",
+    "name": "Matsuyama Airport",
+    "lat": 33.826893,
+    "lon": 132.700114,
+    "country": "JPN",
+    "visits": []
+  },
+  {
     "code": "NGO",
     "name": "Chubu Centrair International Airport",
     "lat": 34.8583,
@@ -1525,6 +2093,14 @@
     "visits": []
   },
   {
+    "code": "ALA",
+    "name": "Almaty International Airport",
+    "lat": 43.354267,
+    "lon": 77.042828,
+    "country": "KAZ",
+    "visits": []
+  },
+  {
     "code": "KEU",
     "name": "Keekorok Airport",
     "lat": -1.5864,
@@ -1541,6 +2117,14 @@
     "visits": []
   },
   {
+    "code": "MBA",
+    "name": "Moi International Airport",
+    "lat": -4.03483,
+    "lon": 39.5942,
+    "country": "KEN",
+    "visits": []
+  },
+  {
     "code": "MDR",
     "name": "Musiara Airstrip",
     "lat": -1.298636,
@@ -1550,7 +2134,7 @@
   },
   {
     "code": "NBO",
-    "name": "Jomo Kenyatta International Airport",
+    "name": "Jomo Kenyatta International Airport (Nairobi)",
     "lat": -1.3192,
     "lon": 36.9275,
     "country": "KEN",
@@ -1613,11 +2197,27 @@
     "visits": []
   },
   {
+    "code": "VNO",
+    "name": "Vilnius International Airport",
+    "lat": 54.634102,
+    "lon": 25.285801,
+    "country": "LTU",
+    "visits": []
+  },
+  {
     "code": "LUX",
     "name": "Luxembourg Airport",
     "lat": 49.6266,
     "lon": 6.2115,
     "country": "LUX",
+    "visits": []
+  },
+  {
+    "code": "RIX",
+    "name": "Riga International Airport",
+    "lat": 56.920752,
+    "lon": 23.970711,
+    "country": "LVA",
     "visits": []
   },
   {
@@ -1650,6 +2250,14 @@
     "lat": 35.731741,
     "lon": -5.921459,
     "country": "MAR",
+    "visits": []
+  },
+  {
+    "code": "RMO",
+    "name": "Chi\u015fin\u0103u International Airport",
+    "lat": 46.92774,
+    "lon": 28.931704,
+    "country": "MDA",
     "visits": []
   },
   {
@@ -1689,6 +2297,22 @@
     "name": "Monterrey International Airport",
     "lat": 25.7783,
     "lon": -100.1064,
+    "country": "MEX",
+    "visits": []
+  },
+  {
+    "code": "OAX",
+    "name": "Xoxocotl\u00e1n International Airport",
+    "lat": 16.998773,
+    "lon": -96.726092,
+    "country": "MEX",
+    "visits": []
+  },
+  {
+    "code": "PVR",
+    "name": "Puerto Vallarta International Airport",
+    "lat": 20.679913,
+    "lon": -105.254391,
     "country": "MEX",
     "visits": []
   },
@@ -1757,8 +2381,16 @@
     "visits": []
   },
   {
+    "code": "FDF",
+    "name": "Martinique Aim\u00e9 C\u00e9saire International Airport",
+    "lat": 14.591,
+    "lon": -61.003201,
+    "country": "MTQ",
+    "visits": []
+  },
+  {
     "code": "MRU",
-    "name": "Sir Seewoosagur Ramgoolam International Airport",
+    "name": "Sir Seewoosagur Ramgoolam International Airport (Port Louis)",
     "lat": -20.430201,
     "lon": 57.683601,
     "country": "MUS",
@@ -1770,6 +2402,30 @@
     "lat": 5.932743,
     "lon": 116.049324,
     "country": "MYS",
+    "visits": []
+  },
+  {
+    "code": "KUL",
+    "name": "Kuala Lumpur International Airport",
+    "lat": 2.74558,
+    "lon": 101.709999,
+    "country": "MYS",
+    "visits": []
+  },
+  {
+    "code": "WDH",
+    "name": "Hosea Kutako International Airport (Windhoek)",
+    "lat": -22.4799,
+    "lon": 17.4709,
+    "country": "NAM",
+    "visits": []
+  },
+  {
+    "code": "LOS",
+    "name": "Murtala Muhammed International Airport (Lagos)",
+    "lat": 6.57737,
+    "lon": 3.32116,
+    "country": "NGA",
     "visits": []
   },
   {
@@ -1813,6 +2469,14 @@
     "name": "Oslo Gardermoen Airport",
     "lat": 60.1976,
     "lon": 11.1004,
+    "country": "NOR",
+    "visits": []
+  },
+  {
+    "code": "SVG",
+    "name": "Stavanger Airport, Sola",
+    "lat": 58.876701,
+    "lon": 5.63778,
     "country": "NOR",
     "visits": []
   },
@@ -1881,6 +2545,14 @@
     "visits": []
   },
   {
+    "code": "NZC",
+    "name": "Maria Reiche Neuman Airport (Nazca)",
+    "lat": -14.854,
+    "lon": -74.961502,
+    "country": "PER",
+    "visits": []
+  },
+  {
     "code": "CEB",
     "name": "Mactan Cebu International Airport",
     "lat": 10.309261,
@@ -1906,7 +2578,7 @@
   },
   {
     "code": "MNL",
-    "name": "Ninoy Aquino International Airport",
+    "name": "Ninoy Aquino International Airport (Manila)",
     "lat": 14.5086,
     "lon": 121.019997,
     "country": "PHL",
@@ -1914,7 +2586,7 @@
   },
   {
     "code": "MPH",
-    "name": "Godofredo P. Ramos Airport",
+    "name": "Godofredo P. Ramos Airport (Caticlan)",
     "lat": 11.9245,
     "lon": 121.954002,
     "country": "PHL",
@@ -1978,7 +2650,7 @@
   },
   {
     "code": "SJU",
-    "name": "Luis Mu\u00f1oz Mar\u00edn International Airport",
+    "name": "Luis Mu\u00f1oz Mar\u00edn International Airport (San Juan)",
     "lat": 18.439,
     "lon": -66.0021,
     "country": "PRI",
@@ -1994,7 +2666,7 @@
   },
   {
     "code": "LIS",
-    "name": "Humberto Delgado Airport",
+    "name": "Humberto Delgado Airport (Lisbon)",
     "lat": 38.7742,
     "lon": -9.1342,
     "country": "PRT",
@@ -2002,10 +2674,18 @@
   },
   {
     "code": "OPO",
-    "name": "Francisco de S\u00e1 Carneiro Airport",
+    "name": "Francisco de S\u00e1 Carneiro Airport (Porto)",
     "lat": 41.2481002808,
     "lon": -8.68138980865,
     "country": "PRT",
+    "visits": []
+  },
+  {
+    "code": "ASU",
+    "name": "Silvio Pettirossi International Airport (Asunci\u00f3n)",
+    "lat": -25.240156,
+    "lon": -57.519227,
+    "country": "PRY",
     "visits": []
   },
   {
@@ -2017,11 +2697,67 @@
     "visits": []
   },
   {
+    "code": "DIA",
+    "name": "Doha International Airport",
+    "lat": 25.259431,
+    "lon": 51.565528,
+    "country": "QAT",
+    "visits": []
+  },
+  {
+    "code": "DOH",
+    "name": "Hamad International Airport",
+    "lat": 25.273056,
+    "lon": 51.608056,
+    "country": "QAT",
+    "visits": []
+  },
+  {
     "code": "XJD",
     "name": "Al Udeid Air Base",
     "lat": 25.1173,
     "lon": 51.315,
     "country": "QAT",
+    "visits": []
+  },
+  {
+    "code": "BBU",
+    "name": "Bucharest B\u0103neasa Aurel Vlaicu International Airport",
+    "lat": 44.503133,
+    "lon": 26.102944,
+    "country": "ROU",
+    "visits": []
+  },
+  {
+    "code": "CLJ",
+    "name": "Avram Iancu Cluj International Airport",
+    "lat": 46.786042,
+    "lon": 23.685733,
+    "country": "ROU",
+    "visits": []
+  },
+  {
+    "code": "OTP",
+    "name": "Bucharest Henri Coand\u0103 International Airport",
+    "lat": 44.571792,
+    "lon": 26.103285,
+    "country": "ROU",
+    "visits": []
+  },
+  {
+    "code": "SBZ",
+    "name": "Sibiu International Airport",
+    "lat": 45.785841,
+    "lon": 24.086666,
+    "country": "ROU",
+    "visits": []
+  },
+  {
+    "code": "TSR",
+    "name": "Timi\u0219oara Traian Vuia International Airport",
+    "lat": 45.809898,
+    "lon": 21.3379,
+    "country": "ROU",
     "visits": []
   },
   {
@@ -2041,8 +2777,16 @@
     "visits": []
   },
   {
+    "code": "KGL",
+    "name": "Kigali International Airport",
+    "lat": -1.96863,
+    "lon": 30.1395,
+    "country": "RWA",
+    "visits": []
+  },
+  {
     "code": "DKR",
-    "name": "L\u00e9opold S\u00e9dar Senghor International Airport",
+    "name": "L\u00e9opold S\u00e9dar Senghor International Airport (Dakar)",
     "lat": 14.7397,
     "lon": -17.4902,
     "country": "SEN",
@@ -2081,10 +2825,26 @@
     "visits": []
   },
   {
+    "code": "BEG",
+    "name": "Belgrade Nikola Tesla Airport",
+    "lat": 44.818401,
+    "lon": 20.309099,
+    "country": "SRB",
+    "visits": []
+  },
+  {
     "code": "KSC",
     "name": "Ko\u0161ice International Airport",
     "lat": 48.6631,
     "lon": 21.2411,
+    "country": "SVK",
+    "visits": []
+  },
+  {
+    "code": "TAT",
+    "name": "Poprad-Tatry Airport",
+    "lat": 49.070994,
+    "lon": 20.241394,
     "country": "SVK",
     "visits": []
   },
@@ -2102,6 +2862,14 @@
     "lat": 18.041,
     "lon": -63.1089,
     "country": "SXM",
+    "visits": []
+  },
+  {
+    "code": "DAM",
+    "name": "Damascus International Airport",
+    "lat": 33.4114990234375,
+    "lon": 36.51559829711914,
+    "country": "SYR",
     "visits": []
   },
   {
@@ -2161,6 +2929,38 @@
     "visits": []
   },
   {
+    "code": "ADB",
+    "name": "Adnan Menderes International Airport (\u0130zmir)",
+    "lat": 38.2924,
+    "lon": 27.157,
+    "country": "TUR",
+    "visits": []
+  },
+  {
+    "code": "ASR",
+    "name": "Kayseri Erkilet International Airport",
+    "lat": 38.770401,
+    "lon": 35.495399,
+    "country": "TUR",
+    "visits": []
+  },
+  {
+    "code": "AYT",
+    "name": "Antalya International Airport",
+    "lat": 36.898701,
+    "lon": 30.800501,
+    "country": "TUR",
+    "visits": []
+  },
+  {
+    "code": "DIY",
+    "name": "Diyarbak\u0131r Airport",
+    "lat": 37.893902,
+    "lon": 40.201,
+    "country": "TUR",
+    "visits": []
+  },
+  {
     "code": "ISL",
     "name": "\u0130stanbul Atat\u00fcrk Airport",
     "lat": 40.971913,
@@ -2202,10 +3002,42 @@
   },
   {
     "code": "JRO",
-    "name": "Kilimanjaro International Airport",
+    "name": "Kilimanjaro International Airport (Arusha)",
     "lat": -3.42941,
     "lon": 37.074501,
     "country": "TZA",
+    "visits": []
+  },
+  {
+    "code": "EBB",
+    "name": "Entebbe International Airport",
+    "lat": 0.042386,
+    "lon": 32.443501,
+    "country": "UGA",
+    "visits": []
+  },
+  {
+    "code": "1H2",
+    "name": "Effingham County Memorial Airport",
+    "lat": 39.070400238,
+    "lon": -88.5335006714,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "1HO",
+    "name": "Highmore Municipal Airport",
+    "lat": 44.540767,
+    "lon": -99.451011,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "1L1",
+    "name": "Lincoln County Airport",
+    "lat": 37.7874984741,
+    "lon": -114.42199707,
+    "country": "USA",
     "visits": []
   },
   {
@@ -2244,6 +3076,14 @@
     "visits": []
   },
   {
+    "code": "ACK",
+    "name": "Nantucket Memorial Airport",
+    "lat": 41.25310135,
+    "lon": -70.06020355,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "ADK",
     "name": "Adak Airport",
     "lat": 51.883564,
@@ -2276,14 +3116,6 @@
     "visits": []
   },
   {
-    "code": "AGO",
-    "name": "Magnolia Municipal Airport",
-    "lat": 33.2275,
-    "lon": -93.2169,
-    "country": "USA",
-    "visits": []
-  },
-  {
     "code": "AGS",
     "name": "Augusta Regional Airport",
     "lat": 33.3699,
@@ -2304,6 +3136,14 @@
     "name": "Albany International Airport",
     "lat": 42.7492,
     "lon": -73.8017,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "AMA",
+    "name": "Rick Husband Amarillo International Airport",
+    "lat": 35.217857,
+    "lon": -101.706444,
     "country": "USA",
     "visits": []
   },
@@ -2372,6 +3212,14 @@
     "visits": []
   },
   {
+    "code": "AUG",
+    "name": "Augusta State Airport",
+    "lat": 44.320598602299995,
+    "lon": -69.7973022461,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "AUS",
     "name": "Austin\u2013Bergstrom International Airport",
     "lat": 30.1944,
@@ -2421,7 +3269,7 @@
   },
   {
     "code": "BDR",
-    "name": "Igor I. Sikorsky Memorial Airport",
+    "name": "Igor I. Sikorsky Memorial Airport (Bridgeport, CT)",
     "lat": 41.1633,
     "lon": -73.1261,
     "country": "USA",
@@ -2432,6 +3280,14 @@
     "name": "Bethel Airport",
     "lat": 60.7798,
     "lon": -161.838,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "BFI",
+    "name": "King County International Airport - Boeing Field",
+    "lat": 47.527042,
+    "lon": -122.29995,
     "country": "USA",
     "visits": []
   },
@@ -2487,6 +3343,30 @@
     ]
   },
   {
+    "code": "BKF",
+    "name": "Lake Brooks Seaplane Base",
+    "lat": 58.554798,
+    "lon": -155.776993,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "BKG",
+    "name": "Branson Airport",
+    "lat": 36.532082,
+    "lon": -93.200544,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "BKX",
+    "name": "Brookings Regional Airport",
+    "lat": 44.304798,
+    "lon": -96.816902,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "BLI",
     "name": "Bellingham International Airport",
     "lat": 48.79280090332031,
@@ -2507,6 +3387,14 @@
     "name": "Central Illinois Regional Airport",
     "lat": 40.4772,
     "lon": -88.9158,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "BMT",
+    "name": "Beaumont Municipal Airport",
+    "lat": 30.070635,
+    "lon": -94.215746,
     "country": "USA",
     "visits": []
   },
@@ -2536,7 +3424,7 @@
   },
   {
     "code": "BOS",
-    "name": "Logan International Airport",
+    "name": "Logan International Airport (Boston, MA)",
     "lat": 42.3656,
     "lon": -71.0096,
     "country": "USA",
@@ -2568,7 +3456,7 @@
   },
   {
     "code": "BRW",
-    "name": "Wiley Post\u2013Will Rogers Memorial Airport",
+    "name": "Wiley Post\u2013Will Rogers Memorial Airport (Utqiagvik, AK)",
     "lat": 71.2856,
     "lon": -156.7661,
     "country": "USA",
@@ -2655,6 +3543,22 @@
     "visits": []
   },
   {
+    "code": "CGI",
+    "name": "Cape Girardeau Regional Airport",
+    "lat": 37.2253,
+    "lon": -89.570801,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "CGS",
+    "name": "College Park Airport",
+    "lat": 38.9805984497,
+    "lon": -76.9223022461,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "CHA",
     "name": "Chattanooga Metropolitan Airport",
     "lat": 35.0353,
@@ -2691,6 +3595,14 @@
     "name": "Chippewa County International Airport",
     "lat": 46.25083,
     "lon": -84.4725,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "CKB",
+    "name": "North Central West Virginia Airport",
+    "lat": 39.2966,
+    "lon": -80.228104,
     "country": "USA",
     "visits": []
   },
@@ -2739,6 +3651,14 @@
     "name": "Houghton County Memorial Airport",
     "lat": 47.1683,
     "lon": -88.4892,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "CNO",
+    "name": "Chino Airport",
+    "lat": 33.97470093,
+    "lon": -117.637001,
     "country": "USA",
     "visits": []
   },
@@ -2831,6 +3751,14 @@
     "visits": []
   },
   {
+    "code": "CWF",
+    "name": "Chennault International Airport (Lake Charles, LA)",
+    "lat": 30.2106,
+    "lon": -93.143204,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "CXC",
     "name": "Chitina Airport",
     "lat": 61.582778,
@@ -2895,6 +3823,14 @@
     "visits": []
   },
   {
+    "code": "DET",
+    "name": "Coleman A. Young Municipal Airport",
+    "lat": 42.40919876,
+    "lon": -83.00990295,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "DFW",
     "name": "Dallas/Fort Worth International Airport",
     "lat": 32.8998,
@@ -2907,6 +3843,14 @@
     "name": "Dothan Regional Airport",
     "lat": 31.3211,
     "lon": -85.4494,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "DJT",
+    "name": "President Donald J. Trump International Airport",
+    "lat": 26.683201,
+    "lon": -80.095596,
     "country": "USA",
     "visits": []
   },
@@ -2977,8 +3921,16 @@
     "visits": []
   },
   {
+    "code": "EDF",
+    "name": "Elmendorf Air Force Base",
+    "lat": 61.251709,
+    "lon": -149.807097,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "EEN",
-    "name": "Dillant\u2013Hopkins Airport",
+    "name": "Dillant\u2013Hopkins Airport (Keene, NH)",
     "lat": 42.8983,
     "lon": -72.2708,
     "country": "USA",
@@ -2989,6 +3941,14 @@
     "name": "Eagle County Regional Airport",
     "lat": 39.6425,
     "lon": -106.9178,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "EKO",
+    "name": "Elko Regional Airport",
+    "lat": 40.82490158081055,
+    "lon": -115.79199981689453,
     "country": "USA",
     "visits": []
   },
@@ -3009,6 +3969,14 @@
     "visits": []
   },
   {
+    "code": "ELY",
+    "name": "Ely Airport Yelland Field",
+    "lat": 39.29970169,
+    "lon": -114.8420029,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "ERI",
     "name": "Erie International Airport",
     "lat": 42.0831,
@@ -3018,7 +3986,7 @@
   },
   {
     "code": "EUG",
-    "name": "Mahlon Sweet Field",
+    "name": "Mahlon Sweet Field (Eugene, OR)",
     "lat": 44.12459945678711,
     "lon": -123.21199798583984,
     "country": "USA",
@@ -3085,6 +4053,14 @@
     "name": "Fayetteville Regional Airport",
     "lat": 34.9911,
     "lon": -78.8803,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "FCA",
+    "name": "Glacier Park International Airport",
+    "lat": 48.310501,
+    "lon": -114.255997,
     "country": "USA",
     "visits": []
   },
@@ -3229,6 +4205,22 @@
     "name": "Spokane International Airport",
     "lat": 47.6199,
     "lon": -117.534,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "GFA",
+    "name": "Malmstrom Air Force Base",
+    "lat": 47.5047,
+    "lon": -111.186996,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "GFL",
+    "name": "Floyd Bennett Memorial Airport",
+    "lat": 43.3412017822,
+    "lon": -73.6102981567,
     "country": "USA",
     "visits": []
   },
@@ -3402,15 +4394,23 @@
   },
   {
     "code": "HNL",
-    "name": "Daniel K. Inouye International Airport",
+    "name": "Daniel K. Inouye International Airport (Honolulu, HI)",
     "lat": 21.3187,
     "lon": -157.9225,
     "country": "USA",
     "visits": []
   },
   {
+    "code": "HON",
+    "name": "Huron Regional Airport",
+    "lat": 44.385201,
+    "lon": -98.2285,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "HOU",
-    "name": "William P. Hobby Airport",
+    "name": "William P. Hobby Airport (Houston, TX)",
     "lat": 29.6456,
     "lon": -95.2789,
     "country": "USA",
@@ -3421,6 +4421,14 @@
     "name": "Westchester County Airport",
     "lat": 41.067,
     "lon": -73.7076,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "HRL",
+    "name": "Valley International Airport",
+    "lat": 26.228500366210938,
+    "lon": -97.65440368652344,
     "country": "USA",
     "visits": []
   },
@@ -3449,6 +4457,14 @@
     "visits": []
   },
   {
+    "code": "HYA",
+    "name": "Cape Cod Gateway Airport",
+    "lat": 41.6693,
+    "lon": -70.280403,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "IAD",
     "name": "Washington Dulles International Airport",
     "lat": 38.9519,
@@ -3466,7 +4482,7 @@
   },
   {
     "code": "IAH",
-    "name": "George Bush Intercontinental Airport",
+    "name": "George Bush Intercontinental Airport (Houston, TX)",
     "lat": 29.9902,
     "lon": -95.3368,
     "country": "USA",
@@ -3477,6 +4493,14 @@
     "name": "Wichita Dwight D. Eisenhower National Airport",
     "lat": 37.6499,
     "lon": -97.4331,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "IKK",
+    "name": "Greater Kankakee Airport",
+    "lat": 41.07139968869999,
+    "lon": -87.8462982178,
     "country": "USA",
     "visits": []
   },
@@ -3545,6 +4569,14 @@
     "visits": []
   },
   {
+    "code": "JAC",
+    "name": "Jackson Hole Airport",
+    "lat": 43.6073,
+    "lon": -110.737999,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "JAN",
     "name": "Jackson\u2013Medgar Wiley Evers International Airport",
     "lat": 32.3111,
@@ -3562,7 +4594,7 @@
   },
   {
     "code": "JFK",
-    "name": "John F. Kennedy International Airport",
+    "name": "John F. Kennedy International Airport (New York City, NY)",
     "lat": 40.6413,
     "lon": -73.7781,
     "country": "USA",
@@ -3577,6 +4609,14 @@
     "name": "Juneau International Airport",
     "lat": 58.355,
     "lon": -134.5764,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "K59",
+    "name": "Amelia Earhart Airport (Atchison, KS)",
+    "lat": 39.570499420166,
+    "lon": -95.1802978515625,
     "country": "USA",
     "visits": []
   },
@@ -3638,7 +4678,7 @@
   },
   {
     "code": "LAS",
-    "name": "Harry Reid International Airport",
+    "name": "Harry Reid International Airport (Las Vegas, NV)",
     "lat": 36.084,
     "lon": -115.1537,
     "country": "USA",
@@ -3666,16 +4706,8 @@
     "visits": []
   },
   {
-    "code": "LBE",
-    "name": "Arnold Palmer Regional Airport",
-    "lat": 40.275902,
-    "lon": -79.4048,
-    "country": "USA",
-    "visits": []
-  },
-  {
     "code": "LCK",
-    "name": "Rickenbacker International Airport",
+    "name": "Rickenbacker International Airport (Columbus, OH)",
     "lat": 39.813801,
     "lon": -82.927803,
     "country": "USA",
@@ -3731,7 +4763,7 @@
   },
   {
     "code": "LIT",
-    "name": "Clinton National Airport",
+    "name": "Clinton National Airport (Little Rock, AR)",
     "lat": 34.7294,
     "lon": -92.2244,
     "country": "USA",
@@ -3758,6 +4790,14 @@
     "name": "Lanai Airport",
     "lat": 20.7856,
     "lon": -156.9514,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "LOL",
+    "name": "Derby Field",
+    "lat": 40.0663986206,
+    "lon": -118.565002441,
     "country": "USA",
     "visits": []
   },
@@ -3794,6 +4834,14 @@
     "visits": []
   },
   {
+    "code": "LYH",
+    "name": "Lynchburg Regional Airport - Preston Glenn Field",
+    "lat": 37.326698,
+    "lon": -79.200401,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "MAF",
     "name": "Midland International Air and Space Port",
     "lat": 31.9425,
@@ -3803,7 +4851,7 @@
   },
   {
     "code": "MBS",
-    "name": "MBS International Airport",
+    "name": "MBS International Airport (Saginaw, MI)",
     "lat": 43.5328,
     "lon": -84.0797,
     "country": "USA",
@@ -3874,6 +4922,14 @@
     "visits": []
   },
   {
+    "code": "MEV",
+    "name": "Minden-Tahoe Airport",
+    "lat": 39.00030136,
+    "lon": -119.7509995,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "MFE",
     "name": "McAllen Miller International Airport",
     "lat": 26.176141,
@@ -3906,6 +4962,14 @@
     "visits": []
   },
   {
+    "code": "MGY",
+    "name": "Dayton-Wright Brothers Airport",
+    "lat": 39.5890007019,
+    "lon": -84.224899292,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "MHK",
     "name": "Manhattan Regional Airport",
     "lat": 39.14099884033203,
@@ -3931,9 +4995,17 @@
   },
   {
     "code": "MKE",
-    "name": "General Mitchell International Airport",
+    "name": "General Mitchell International Airport (Milwaukee, WI)",
     "lat": 42.9469,
     "lon": -87.9022,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "MKG",
+    "name": "Muskegon County Airport",
+    "lat": 43.169498,
+    "lon": -86.238197,
     "country": "USA",
     "visits": []
   },
@@ -3974,6 +5046,14 @@
     "name": "Monroe Regional Airport",
     "lat": 32.5108,
     "lon": -92.0378,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "MMH",
+    "name": "Mammoth Yosemite Airport",
+    "lat": 37.625381,
+    "lon": -118.84306,
     "country": "USA",
     "visits": []
   },
@@ -4078,6 +5158,14 @@
     "visits": []
   },
   {
+    "code": "MUL",
+    "name": "Spence Airport",
+    "lat": 31.141569,
+    "lon": -83.703718,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "MVY",
     "name": "Martha's Vineyard Airport",
     "lat": 41.3931,
@@ -4098,6 +5186,46 @@
     "name": "Myrtle Beach International Airport",
     "lat": 33.6797,
     "lon": -78.9283,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "NIP",
+    "name": "Naval Air Station Jacksonville",
+    "lat": 30.2344,
+    "lon": -81.6871,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "NLC",
+    "name": "Naval Air Station Lemoore",
+    "lat": 36.0833,
+    "lon": -119.9833,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "NOL",
+    "name": "Naval Air Station Joint Reserve Base New Orleans (Alvin Callender Field)",
+    "lat": 29.825300216674805,
+    "lon": -90.03500366210938,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "NTU",
+    "name": "Naval Air Station Oceana",
+    "lat": 36.8181,
+    "lon": -76.0356,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "NUW",
+    "name": "Naval Air Station Whidbey Island",
+    "lat": 48.3642,
+    "lon": -122.6542,
     "country": "USA",
     "visits": []
   },
@@ -4186,7 +5314,7 @@
   },
   {
     "code": "ORD",
-    "name": "O'Hare International Airport",
+    "name": "O'Hare International Airport (Chicago, IL)",
     "lat": 41.9742,
     "lon": -87.9073,
     "country": "USA",
@@ -4209,6 +5337,14 @@
     "visits": []
   },
   {
+    "code": "ORL",
+    "name": "Orlando Executive Airport",
+    "lat": 28.5455,
+    "lon": -81.332901,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "OSU",
     "name": "Ohio State University Airport",
     "lat": 40.0795,
@@ -4218,7 +5354,7 @@
   },
   {
     "code": "OTZ",
-    "name": "Ralph Wien Memorial Airport",
+    "name": "Ralph Wien Memorial Airport (Kotzebue, AK)",
     "lat": 66.8906,
     "lon": -162.6042,
     "country": "USA",
@@ -4237,6 +5373,14 @@
     "name": "Seattle Paine Field International Airport",
     "lat": 47.9061,
     "lon": -122.2814,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "PAH",
+    "name": "Barkley Regional Airport (Paducah, KY)",
+    "lat": 37.06079864501953,
+    "lon": -88.7738037109375,
     "country": "USA",
     "visits": []
   },
@@ -4350,10 +5494,34 @@
     "visits": []
   },
   {
+    "code": "PIR",
+    "name": "Pierre Regional Airport",
+    "lat": 44.38270187,
+    "lon": -100.2860031,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "PIT",
     "name": "Pittsburgh International Airport",
     "lat": 40.49152,
     "lon": -80.23287,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "PKB",
+    "name": "Mid Ohio Valley Regional Airport",
+    "lat": 39.3451,
+    "lon": -81.439201,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "PLN",
+    "name": "Pellston Regional Airport of Emmet County Airport",
+    "lat": 45.57089996,
+    "lon": -84.79669952,
     "country": "USA",
     "visits": []
   },
@@ -4431,7 +5599,7 @@
   },
   {
     "code": "PVD",
-    "name": "Theodore Francis Green Memorial State Airport",
+    "name": "Theodore Francis Green Memorial State Airport (Providence, RI)",
     "lat": 41.7239,
     "lon": -71.4283,
     "country": "USA",
@@ -4471,7 +5639,7 @@
   },
   {
     "code": "RDM",
-    "name": "Roberts Field",
+    "name": "Roberts Field (Redmond, OR)",
     "lat": 44.2541,
     "lon": -121.1499,
     "country": "USA",
@@ -4482,6 +5650,14 @@
     "name": "Raleigh\u2013Durham International Airport",
     "lat": 35.8772,
     "lon": -78.7889,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "RFD",
+    "name": "Chicago Rockford International Airport",
+    "lat": 42.1954,
+    "lon": -89.097198,
     "country": "USA",
     "visits": []
   },
@@ -4502,6 +5678,14 @@
     "visits": []
   },
   {
+    "code": "RLD",
+    "name": "Richland Airport",
+    "lat": 46.305599,
+    "lon": -119.304001,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "RND",
     "name": "Randolph Air Force Base",
     "lat": 29.529699,
@@ -4514,6 +5698,14 @@
     "name": "Reno\u2013Tahoe International Airport",
     "lat": 39.4992,
     "lon": -119.7681,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "RNT",
+    "name": "Renton Municipal Airport",
+    "lat": 47.4930992126,
+    "lon": -122.216003418,
     "country": "USA",
     "visits": []
   },
@@ -4614,6 +5806,14 @@
     "visits": []
   },
   {
+    "code": "SBY",
+    "name": "Salisbury Ocean City Wicomico Regional Airport",
+    "lat": 38.34049987792969,
+    "lon": -75.51029968261719,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "SCC",
     "name": "Deadhorse Airport",
     "lat": 70.1947,
@@ -4654,6 +5854,22 @@
     "visits": [
       "L"
     ]
+  },
+  {
+    "code": "SFB",
+    "name": "Orlando Sanford International Airport",
+    "lat": 28.774277,
+    "lon": -81.234626,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "SFM",
+    "name": "Sanford Seacoast Regional Airport",
+    "lat": 43.393901824951,
+    "lon": -70.708000183105,
+    "country": "USA",
+    "visits": []
   },
   {
     "code": "SFO",
@@ -4759,10 +5975,26 @@
     "visits": []
   },
   {
+    "code": "SPG",
+    "name": "Albert Whitted Airport",
+    "lat": 27.7651,
+    "lon": -82.626999,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "SPI",
     "name": "Abraham Lincoln Capital Airport",
     "lat": 39.8442,
     "lon": -89.6781,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "SPS",
+    "name": "Wichita Falls Municipal Airport / Sheppard Air Force Base",
+    "lat": 33.9888,
+    "lon": -98.491898,
     "country": "USA",
     "visits": []
   },
@@ -4791,10 +6023,10 @@
     "visits": []
   },
   {
-    "code": "STK",
-    "name": "Sterling Municipal Airport",
-    "lat": 40.613497,
-    "lon": -103.263833,
+    "code": "SSI",
+    "name": "St Simons Island Airport",
+    "lat": 31.1518,
+    "lon": -81.391296,
     "country": "USA",
     "visits": []
   },
@@ -4840,7 +6072,7 @@
   },
   {
     "code": "SWF",
-    "name": "Stewart International Airport",
+    "name": "Stewart International Airport (Newburgh, NY)",
     "lat": 41.5042,
     "lon": -74.1047,
     "country": "USA",
@@ -4887,6 +6119,14 @@
     "visits": []
   },
   {
+    "code": "TKF",
+    "name": "Truckee Tahoe Airport",
+    "lat": 39.318628,
+    "lon": -120.140562,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "TLH",
     "name": "Tallahassee International Airport",
     "lat": 30.3968,
@@ -4896,7 +6136,7 @@
   },
   {
     "code": "TOA",
-    "name": "Zamperini Field",
+    "name": "Zamperini Field (Torrance, CA)",
     "lat": 33.803398132324,
     "lon": -118.33999633789,
     "country": "USA",
@@ -4959,6 +6199,14 @@
     "visits": []
   },
   {
+    "code": "TVL",
+    "name": "Lake Tahoe Airport",
+    "lat": 38.89390182495117,
+    "lon": -119.99500274658203,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "TYR",
     "name": "Tyler Pounds Regional Airport",
     "lat": 32.3539,
@@ -4968,7 +6216,7 @@
   },
   {
     "code": "TYS",
-    "name": "McGhee Tyson Airport",
+    "name": "McGhee Tyson Airport (Knoxville, TN)",
     "lat": 35.8111,
     "lon": -83.9941,
     "country": "USA",
@@ -4979,6 +6227,22 @@
     "name": "Concord-Padgett Regional Airport",
     "lat": 35.3878,
     "lon": -80.7091,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "VAD",
+    "name": "Moody Air Force Base",
+    "lat": 30.9678001404,
+    "lon": -83.1930007935,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "VDI",
+    "name": "Vidalia Regional Airport",
+    "lat": 32.192699432373,
+    "lon": -82.371200561523,
     "country": "USA",
     "visits": []
   },
@@ -4999,6 +6263,14 @@
     "visits": []
   },
   {
+    "code": "VNY",
+    "name": "Van Nuys Airport",
+    "lat": 34.209801,
+    "lon": -118.489998,
+    "country": "USA",
+    "visits": []
+  },
+  {
     "code": "VPS",
     "name": "Destin\u2013Fort Walton Beach Airport",
     "lat": 30.4955,
@@ -5011,6 +6283,14 @@
     "name": "Enid Woodring Regional Airport",
     "lat": 36.3791999817,
     "lon": -97.7910995483,
+    "country": "USA",
+    "visits": []
+  },
+  {
+    "code": "WMC",
+    "name": "Winnemucca Municipal Airport",
+    "lat": 40.8965988159,
+    "lon": -117.805999756,
     "country": "USA",
     "visits": []
   },
@@ -5039,6 +6319,22 @@
     "visits": []
   },
   {
+    "code": "TAS",
+    "name": "Tashkent International Airport",
+    "lat": 41.2579,
+    "lon": 69.281197,
+    "country": "UZB",
+    "visits": []
+  },
+  {
+    "code": "UGC",
+    "name": "Urgench International Airport",
+    "lat": 41.58274,
+    "lon": 60.64338,
+    "country": "UZB",
+    "visits": []
+  },
+  {
     "code": "SPB",
     "name": "Charlotte Amalie Harbor Seaplane Base",
     "lat": 18.3386,
@@ -5056,7 +6352,7 @@
   },
   {
     "code": "STT",
-    "name": "Cyril E. King Airport",
+    "name": "Cyril E. King Airport (Charlotte Amalie)",
     "lat": 18.3373,
     "lon": -64.9734,
     "country": "VIR",
@@ -5067,6 +6363,14 @@
     "name": "Buon Ma Thuot Airport",
     "lat": 12.668299675,
     "lon": 108.120002747,
+    "country": "VNM",
+    "visits": []
+  },
+  {
+    "code": "DAD",
+    "name": "Da Nang International Airport",
+    "lat": 16.0439,
+    "lon": 108.198997,
     "country": "VNM",
     "visits": []
   },
@@ -5103,10 +6407,34 @@
     "visits": []
   },
   {
+    "code": "DUR",
+    "name": "King Shaka International Airport (Durban)",
+    "lat": -29.613381,
+    "lon": 31.117942,
+    "country": "ZAF",
+    "visits": []
+  },
+  {
     "code": "JNB",
-    "name": "O.R. Tambo International Airport",
+    "name": "O.R. Tambo International Airport (Johannesburg)",
     "lat": -26.1392,
     "lon": 28.246,
+    "country": "ZAF",
+    "visits": []
+  },
+  {
+    "code": "NLP",
+    "name": "Nelspruit Airport",
+    "lat": -25.5,
+    "lon": 30.9137992859,
+    "country": "ZAF",
+    "visits": []
+  },
+  {
+    "code": "PLZ",
+    "name": "Chief Dawid Stuurman International Airport (Gqeberha)",
+    "lat": -33.989715,
+    "lon": 25.617353,
     "country": "ZAF",
     "visits": []
   }
