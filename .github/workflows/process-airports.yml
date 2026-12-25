@@ -27,9 +27,12 @@ concurrency:
 jobs:
   process:
     if: >
-      github.event_name != 'workflow_dispatch'
-      || (github.ref == 'refs/heads/master'
-        && (github.actor == 'mapcat' || github.actor == 'jteresco'))
+      github.repository == 'TravelMapping/AirportData'
+      && (
+        github.event_name != 'workflow_dispatch'
+        || (github.ref == 'refs/heads/master'
+          && (github.actor == 'mapcat' || github.actor == 'jteresco'))
+      )
     runs-on: ubuntu-latest
     steps:
       - name: Checkout master
