@@ -727,7 +727,9 @@
     "lat": 43.6777,
     "lon": -79.6248,
     "country": "CAN",
-    "visits": []
+    "visits": [
+      "X"
+    ]
   },
   {
     "code": "YZF",
@@ -3040,8 +3042,7 @@
     "country": "USA",
     "visits": [
       "A",
-      "D",
-      "L"
+      "D"
     ]
   },
   {
@@ -4494,7 +4495,7 @@
     "lon": -77.4481,
     "country": "USA",
     "visits": [
-      "X"
+      "L"
     ]
   },
   {
