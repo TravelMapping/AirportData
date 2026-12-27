@@ -1319,6 +1319,14 @@
     "visits": []
   },
   {
+    "code": "LYS",
+    "name": "Lyon Saint-Exup\u00e9ry Airport",
+    "lat": 45.725996,
+    "lon": 5.090139,
+    "country": "FRA",
+    "visits": []
+  },
+  {
     "code": "MRS",
     "name": "Marseille Provence Airport",
     "lat": 43.438088,

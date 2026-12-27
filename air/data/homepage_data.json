@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T20:05:24.903332Z",
+  "generated_at": "2026-12-27T23:14:49.407658Z",
   "stats": {
-    "active_users": 66,
-    "airports_mapped": 705,
-    "total_visits": 6096
+    "active_users": 67,
+    "airports_mapped": 706,
+    "total_visits": 6119
   },
   "top_travelers": [
     {
@@ -43,14 +43,18 @@
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=aznate\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">aznate</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=cl94\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cl94</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=missbatz\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">missbatz</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=ntallyn\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ntallyn</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=mojavenc\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mojavenc</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=ozarkman417\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ozarkman417</a> joined the site as a new traveler!",
-    "<a href=\"/AirportData/air/web/user.html?user=mapcat\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mapcat</a> updated their flight map."
+    "<a href=\"/AirportData/air/web/user.html?user=ozarkman417\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ozarkman417</a> joined the site as a new traveler!"
   ],
   "recently_added_airports": [
+    {
+      "code": "LYS",
+      "name": "Lyon Saint-Exupéry Airport"
+    },
     {
       "code": "SVG",
       "name": "Stavanger Airport, Sola"
@@ -66,10 +70,6 @@
     {
       "code": "EXT",
       "name": "Exeter International Airport"
-    },
-    {
-      "code": "FUE",
-      "name": "Fuerteventura Airport"
     }
   ]
 }

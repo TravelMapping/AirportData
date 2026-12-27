@@ -1,5 +1,9 @@
 [
   {
+    "code": "LYS",
+    "name": "Lyon Saint-Exupéry Airport"
+  },
+  {
     "code": "SVG",
     "name": "Stavanger Airport, Sola"
   },
@@ -14,9 +18,5 @@
   {
     "code": "EXT",
     "name": "Exeter International Airport"
-  },
-  {
-    "code": "FUE",
-    "name": "Fuerteventura Airport"
   }
 ]
