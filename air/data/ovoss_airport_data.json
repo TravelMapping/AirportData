@@ -2321,6 +2321,14 @@
     "visits": []
   },
   {
+    "code": "CZM",
+    "name": "Cozumel International Airport",
+    "lat": 20.514922,
+    "lon": -86.928538,
+    "country": "MEX",
+    "visits": []
+  },
+  {
     "code": "GDL",
     "name": "Guadalajara International Airport",
     "lat": 20.523342,

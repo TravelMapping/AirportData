@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T23:14:49.407658Z",
+  "generated_at": "2026-12-27T23:27:24.634449Z",
   "stats": {
-    "active_users": 67,
-    "airports_mapped": 706,
-    "total_visits": 6119
+    "active_users": 68,
+    "airports_mapped": 707,
+    "total_visits": 6146
   },
   "top_travelers": [
     {
@@ -25,32 +25,42 @@
   "most_visited_airports": [
     {
       "rank": 1,
+      "code": "ATL",
+      "name": "Hartsfield–Jackson Atlanta International Airport",
+      "visitor_count": 46
+    },
+    {
+      "rank": 1,
       "code": "DEN",
       "name": "Denver International Airport",
       "visitor_count": 46
     },
     {
-      "rank": 2,
-      "code": "ATL",
-      "name": "Hartsfield–Jackson Atlanta International Airport",
+      "rank": 3,
+      "code": "MCO",
+      "name": "Orlando International Airport",
       "visitor_count": 45
     },
     {
-      "rank": 2,
+      "rank": 3,
       "code": "ORD",
       "name": "O'Hare International Airport (Chicago, IL)",
       "visitor_count": 45
     }
   ],
   "recent_updates": [
+    "<a href=\"/AirportData/air/web/user.html?user=epzik8\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">epzik8</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=aznate\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">aznate</a> joined the site as a new traveler!",
     "<a href=\"/AirportData/air/web/user.html?user=cl94\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">cl94</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=missbatz\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">missbatz</a> updated their flight map.",
     "<a href=\"/AirportData/air/web/user.html?user=ntallyn\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ntallyn</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=mojavenc\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mojavenc</a> updated their flight map.",
-    "<a href=\"/AirportData/air/web/user.html?user=ozarkman417\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">ozarkman417</a> joined the site as a new traveler!"
+    "<a href=\"/AirportData/air/web/user.html?user=mojavenc\" style=\"color: #3182ce; font-weight: bold; text-decoration: none;\" onmouseover=\"this.style.textDecoration='underline'\" onmouseout=\"this.style.textDecoration='none'\">mojavenc</a> updated their flight map."
   ],
   "recently_added_airports": [
+    {
+      "code": "CZM",
+      "name": "Cozumel International Airport"
+    },
     {
       "code": "LYS",
       "name": "Lyon Saint-Exupéry Airport"
@@ -66,10 +76,6 @@
     {
       "code": "CGN",
       "name": "Cologne Bonn Airport"
-    },
-    {
-      "code": "EXT",
-      "name": "Exeter International Airport"
     }
   ]
 }

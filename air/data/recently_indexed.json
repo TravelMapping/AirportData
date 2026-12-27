@@ -1,5 +1,9 @@
 [
   {
+    "code": "CZM",
+    "name": "Cozumel International Airport"
+  },
+  {
     "code": "LYS",
     "name": "Lyon Saint-Exupéry Airport"
   },
@@ -14,9 +18,5 @@
   {
     "code": "CGN",
     "name": "Cologne Bonn Airport"
-  },
-  {
-    "code": "EXT",
-    "name": "Exeter International Airport"
   }
 ]
