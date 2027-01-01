@@ -5447,7 +5447,10 @@
     "lat": 39.8744,
     "lon": -75.2424,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "PHX",
@@ -5833,7 +5836,10 @@
     "lat": 47.4502,
     "lon": -122.3088,
     "country": "USA",
-    "visits": []
+    "visits": [
+      "A",
+      "D"
+    ]
   },
   {
     "code": "SFB",
